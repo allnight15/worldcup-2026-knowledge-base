@@ -1,0 +1,7 @@
+# 飞书 API 凭证（不要上传到公开仓库）
+feishu_config.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
