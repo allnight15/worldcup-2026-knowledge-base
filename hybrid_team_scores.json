@@ -1,0 +1,1315 @@
+{
+  "methodology": {
+    "name": "Klement-Claude 混合模型",
+    "weights": "克氏宏观经济变量40% + Claude足球变量60%",
+    "klement_vars": [
+      "GDP per capita (对数尺度)",
+      "Population (对数尺度)"
+    ],
+    "claude_vars": [
+      "FIFA排名",
+      "Transfermarkt身价",
+      "洲联历史竞争力"
+    ],
+    "injury_form_adj": "仅保留可验证的伤病/状态调整，删除所有叙事偏见",
+    "note": "GDP和人口数据来自IMF 2026和World Bank"
+  },
+  "teams": [
+    {
+      "fifa_code": "ESP",
+      "name_cn": "西班牙",
+      "group": "H",
+      "fifa_rank": 2,
+      "market_value_eur": 1260000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 35000,
+      "population_m": 48.0,
+      "scores": {
+        "overall": 10.0,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 2.48,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.48,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 35000,
+          "population_millions": 48.0
+        }
+      }
+    },
+    {
+      "fifa_code": "GER",
+      "name_cn": "德国",
+      "group": "E",
+      "fifa_rank": 10,
+      "market_value_eur": 998000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 65000,
+      "population_m": 84.5,
+      "scores": {
+        "overall": 9.9,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 2.29,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.29,
+          "injury_adj": 0.1
+        },
+        "macro_data": {
+          "gdp_per_capita": 65000,
+          "population_millions": 84.5
+        }
+      }
+    },
+    {
+      "fifa_code": "FRA",
+      "name_cn": "法国",
+      "group": "I",
+      "fifa_rank": 3,
+      "market_value_eur": 1530000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 52000,
+      "population_m": 68.0,
+      "scores": {
+        "overall": 9.9,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 2.45,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.45,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 52000,
+          "population_millions": 68.0
+        }
+      }
+    },
+    {
+      "fifa_code": "ENG",
+      "name_cn": "英格兰",
+      "group": "L",
+      "fifa_rank": 4,
+      "market_value_eur": 1310000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 54000,
+      "population_m": 57.0,
+      "scores": {
+        "overall": 9.9,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 2.43,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.43,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 54000,
+          "population_millions": 57.0
+        }
+      }
+    },
+    {
+      "fifa_code": "NED",
+      "name_cn": "荷兰",
+      "group": "F",
+      "fifa_rank": 8,
+      "market_value_eur": 837000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 65000,
+      "population_m": 18.0,
+      "scores": {
+        "overall": 9.7,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.85,
+          "klement_subtotal": 3.85,
+          "rank_score": 2.33,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.33,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 65000,
+          "population_millions": 18.0
+        }
+      }
+    },
+    {
+      "fifa_code": "ARG",
+      "name_cn": "阿根廷",
+      "group": "J",
+      "fifa_rank": 1,
+      "market_value_eur": 818000000,
+      "confederation": "CONMEBOL",
+      "gdp_per_capita": 14500,
+      "population_m": 46.0,
+      "scores": {
+        "overall": 9.7,
+        "breakdown": {
+          "gdp_pc_score": 1.75,
+          "population_score": 2.0,
+          "klement_subtotal": 3.75,
+          "rank_score": 2.5,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.5,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 14500,
+          "population_millions": 46.0
+        }
+      }
+    },
+    {
+      "fifa_code": "BEL",
+      "name_cn": "比利时",
+      "group": "G",
+      "fifa_rank": 9,
+      "market_value_eur": 543000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 55000,
+      "population_m": 11.7,
+      "scores": {
+        "overall": 9.5,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.68,
+          "klement_subtotal": 3.68,
+          "rank_score": 2.31,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.31,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 55000,
+          "population_millions": 11.7
+        }
+      }
+    },
+    {
+      "fifa_code": "POR",
+      "name_cn": "葡萄牙",
+      "group": "K",
+      "fifa_rank": 5,
+      "market_value_eur": 1020000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 30000,
+      "population_m": 10.7,
+      "scores": {
+        "overall": 9.4,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.65,
+          "klement_subtotal": 3.65,
+          "rank_score": 2.4,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.4,
+          "injury_adj": -0.1
+        },
+        "macro_data": {
+          "gdp_per_capita": 30000,
+          "population_millions": 10.7
+        }
+      }
+    },
+    {
+      "fifa_code": "BRA",
+      "name_cn": "巴西",
+      "group": "C",
+      "fifa_rank": 6,
+      "market_value_eur": 912000000,
+      "confederation": "CONMEBOL",
+      "gdp_per_capita": 12500,
+      "population_m": 215.0,
+      "scores": {
+        "overall": 9.3,
+        "breakdown": {
+          "gdp_pc_score": 1.68,
+          "population_score": 2.0,
+          "klement_subtotal": 3.68,
+          "rank_score": 2.38,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.38,
+          "injury_adj": -0.2
+        },
+        "macro_data": {
+          "gdp_per_capita": 12500,
+          "population_millions": 215.0
+        }
+      }
+    },
+    {
+      "fifa_code": "TUR",
+      "name_cn": "土耳其",
+      "group": "D",
+      "fifa_rank": 20,
+      "market_value_eur": 380000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 13500,
+      "population_m": 86.0,
+      "scores": {
+        "overall": 9.2,
+        "breakdown": {
+          "gdp_pc_score": 1.72,
+          "population_score": 2.0,
+          "klement_subtotal": 3.72,
+          "rank_score": 2.05,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.05,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 13500,
+          "population_millions": 86.0
+        }
+      }
+    },
+    {
+      "fifa_code": "SUI",
+      "name_cn": "瑞士",
+      "group": "B",
+      "fifa_rank": 18,
+      "market_value_eur": 350000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 106000,
+      "population_m": 9.0,
+      "scores": {
+        "overall": 9.1,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.58,
+          "klement_subtotal": 3.58,
+          "rank_score": 2.1,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.1,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 106000,
+          "population_millions": 9.0
+        }
+      }
+    },
+    {
+      "fifa_code": "AUT",
+      "name_cn": "奥地利",
+      "group": "J",
+      "fifa_rank": 21,
+      "market_value_eur": 420000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 56000,
+      "population_m": 9.1,
+      "scores": {
+        "overall": 9.1,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.58,
+          "klement_subtotal": 3.58,
+          "rank_score": 2.02,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.02,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 56000,
+          "population_millions": 9.1
+        }
+      }
+    },
+    {
+      "fifa_code": "COL",
+      "name_cn": "哥伦比亚",
+      "group": "K",
+      "fifa_rank": 12,
+      "market_value_eur": 380000000,
+      "confederation": "CONMEBOL",
+      "gdp_per_capita": 8000,
+      "population_m": 53.0,
+      "scores": {
+        "overall": 9.1,
+        "breakdown": {
+          "gdp_pc_score": 1.44,
+          "population_score": 2.0,
+          "klement_subtotal": 3.44,
+          "rank_score": 2.24,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.24,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 8000,
+          "population_millions": 53.0
+        }
+      }
+    },
+    {
+      "fifa_code": "JPN",
+      "name_cn": "日本",
+      "group": "F",
+      "fifa_rank": 17,
+      "market_value_eur": 320000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 35000,
+      "population_m": 124.0,
+      "scores": {
+        "overall": 9.0,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 2.12,
+          "value_score": 2.0,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.52,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 35000,
+          "population_millions": 124.0
+        }
+      }
+    },
+    {
+      "fifa_code": "CRO",
+      "name_cn": "克罗地亚",
+      "group": "L",
+      "fifa_rank": 11,
+      "market_value_eur": 360000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 25000,
+      "population_m": 3.9,
+      "scores": {
+        "overall": 9.0,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.25,
+          "klement_subtotal": 3.25,
+          "rank_score": 2.26,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.26,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 25000,
+          "population_millions": 3.9
+        }
+      }
+    },
+    {
+      "fifa_code": "USA",
+      "name_cn": "美国",
+      "group": "D",
+      "fifa_rank": 15,
+      "market_value_eur": 378000000,
+      "confederation": "CONCACAF",
+      "gdp_per_capita": 94500,
+      "population_m": 340.0,
+      "scores": {
+        "overall": 8.9,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 2.17,
+          "value_score": 2.0,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.57,
+          "injury_adj": -0.1
+        },
+        "macro_data": {
+          "gdp_per_capita": 94500,
+          "population_millions": 340.0
+        }
+      }
+    },
+    {
+      "fifa_code": "KOR",
+      "name_cn": "韩国",
+      "group": "A",
+      "fifa_rank": 23,
+      "market_value_eur": 320000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 36000,
+      "population_m": 52.0,
+      "scores": {
+        "overall": 8.8,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 1.98,
+          "value_score": 2.0,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.38,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 36000,
+          "population_millions": 52.0
+        }
+      }
+    },
+    {
+      "fifa_code": "AUS",
+      "name_cn": "澳大利亚",
+      "group": "D",
+      "fifa_rank": 24,
+      "market_value_eur": 200000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 65000,
+      "population_m": 27.0,
+      "scores": {
+        "overall": 8.8,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 1.95,
+          "value_score": 1.96,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.31,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 65000,
+          "population_millions": 27.0
+        }
+      }
+    },
+    {
+      "fifa_code": "MEX",
+      "name_cn": "墨西哥",
+      "group": "A",
+      "fifa_rank": 14,
+      "market_value_eur": 168000000,
+      "confederation": "CONCACAF",
+      "gdp_per_capita": 16000,
+      "population_m": 130.0,
+      "scores": {
+        "overall": 8.7,
+        "breakdown": {
+          "gdp_pc_score": 1.8,
+          "population_score": 2.0,
+          "klement_subtotal": 3.8,
+          "rank_score": 2.19,
+          "value_score": 1.91,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.5,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 16000,
+          "population_millions": 130.0
+        }
+      }
+    },
+    {
+      "fifa_code": "CZE",
+      "name_cn": "捷克",
+      "group": "A",
+      "fifa_rank": 39,
+      "market_value_eur": 380000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 31000,
+      "population_m": 10.9,
+      "scores": {
+        "overall": 8.7,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.65,
+          "klement_subtotal": 3.65,
+          "rank_score": 1.6,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 4.6,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 31000,
+          "population_millions": 10.9
+        }
+      }
+    },
+    {
+      "fifa_code": "SWE",
+      "name_cn": "瑞典",
+      "group": "F",
+      "fifa_rank": 38,
+      "market_value_eur": 300000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 56000,
+      "population_m": 10.5,
+      "scores": {
+        "overall": 8.7,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.64,
+          "klement_subtotal": 3.64,
+          "rank_score": 1.62,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 4.62,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 56000,
+          "population_millions": 10.5
+        }
+      }
+    },
+    {
+      "fifa_code": "URU",
+      "name_cn": "乌拉圭",
+      "group": "H",
+      "fifa_rank": 16,
+      "market_value_eur": 450000000,
+      "confederation": "CONMEBOL",
+      "gdp_per_capita": 22000,
+      "population_m": 3.4,
+      "scores": {
+        "overall": 8.7,
+        "breakdown": {
+          "gdp_pc_score": 1.97,
+          "population_score": 1.2,
+          "klement_subtotal": 3.17,
+          "rank_score": 2.14,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.14,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 22000,
+          "population_millions": 3.4
+        }
+      }
+    },
+    {
+      "fifa_code": "CAN",
+      "name_cn": "加拿大",
+      "group": "B",
+      "fifa_rank": 26,
+      "market_value_eur": 176000000,
+      "confederation": "CONCACAF",
+      "gdp_per_capita": 60000,
+      "population_m": 40.0,
+      "scores": {
+        "overall": 8.6,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 1.9,
+          "value_score": 1.92,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.23,
+          "injury_adj": -0.1
+        },
+        "macro_data": {
+          "gdp_per_capita": 60000,
+          "population_millions": 40.0
+        }
+      }
+    },
+    {
+      "fifa_code": "ECU",
+      "name_cn": "厄瓜多尔",
+      "group": "E",
+      "fifa_rank": 22,
+      "market_value_eur": 280000000,
+      "confederation": "CONMEBOL",
+      "gdp_per_capita": 6700,
+      "population_m": 18.0,
+      "scores": {
+        "overall": 8.6,
+        "breakdown": {
+          "gdp_pc_score": 1.35,
+          "population_score": 1.85,
+          "klement_subtotal": 3.2,
+          "rank_score": 2.0,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 5.0,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 6700,
+          "population_millions": 18.0
+        }
+      }
+    },
+    {
+      "fifa_code": "NOR",
+      "name_cn": "挪威",
+      "group": "I",
+      "fifa_rank": 31,
+      "market_value_eur": 601000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 95000,
+      "population_m": 5.5,
+      "scores": {
+        "overall": 8.6,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.39,
+          "klement_subtotal": 3.39,
+          "rank_score": 1.79,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 4.79,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 95000,
+          "population_millions": 5.5
+        }
+      }
+    },
+    {
+      "fifa_code": "MAR",
+      "name_cn": "摩洛哥",
+      "group": "C",
+      "fifa_rank": 7,
+      "market_value_eur": 450000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 4000,
+      "population_m": 38.0,
+      "scores": {
+        "overall": 8.5,
+        "breakdown": {
+          "gdp_pc_score": 1.08,
+          "population_score": 2.0,
+          "klement_subtotal": 3.08,
+          "rank_score": 2.36,
+          "value_score": 2.0,
+          "confed_score": 0.5,
+          "claude_subtotal": 4.86,
+          "injury_adj": 0.1
+        },
+        "macro_data": {
+          "gdp_per_capita": 4000,
+          "population_millions": 38.0
+        }
+      }
+    },
+    {
+      "fifa_code": "SCO",
+      "name_cn": "苏格兰",
+      "group": "C",
+      "fifa_rank": 44,
+      "market_value_eur": 280000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 48000,
+      "population_m": 5.5,
+      "scores": {
+        "overall": 8.3,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.39,
+          "klement_subtotal": 3.39,
+          "rank_score": 1.48,
+          "value_score": 2.0,
+          "confed_score": 1.0,
+          "claude_subtotal": 4.48,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 48000,
+          "population_millions": 5.5
+        }
+      }
+    },
+    {
+      "fifa_code": "IRN",
+      "name_cn": "伊朗",
+      "group": "G",
+      "fifa_rank": 19,
+      "market_value_eur": 180000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 5200,
+      "population_m": 89.0,
+      "scores": {
+        "overall": 8.0,
+        "breakdown": {
+          "gdp_pc_score": 1.22,
+          "population_score": 2.0,
+          "klement_subtotal": 3.22,
+          "rank_score": 2.07,
+          "value_score": 1.93,
+          "confed_score": 0.4,
+          "claude_subtotal": 4.4,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 5200,
+          "population_millions": 89.0
+        }
+      }
+    },
+    {
+      "fifa_code": "KSA",
+      "name_cn": "沙特阿拉伯",
+      "group": "H",
+      "fifa_rank": 42,
+      "market_value_eur": 90000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 33000,
+      "population_m": 37.0,
+      "scores": {
+        "overall": 8.0,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 2.0,
+          "klement_subtotal": 4.0,
+          "rank_score": 1.52,
+          "value_score": 1.72,
+          "confed_score": 0.4,
+          "claude_subtotal": 3.64,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 33000,
+          "population_millions": 37.0
+        }
+      }
+    },
+    {
+      "fifa_code": "ALG",
+      "name_cn": "阿尔及利亚",
+      "group": "J",
+      "fifa_rank": 25,
+      "market_value_eur": 250000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 4500,
+      "population_m": 46.0,
+      "scores": {
+        "overall": 8.0,
+        "breakdown": {
+          "gdp_pc_score": 1.14,
+          "population_score": 2.0,
+          "klement_subtotal": 3.14,
+          "rank_score": 1.93,
+          "value_score": 2.0,
+          "confed_score": 0.5,
+          "claude_subtotal": 4.43,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 4500,
+          "population_millions": 46.0
+        }
+      }
+    },
+    {
+      "fifa_code": "RSA",
+      "name_cn": "南非",
+      "group": "A",
+      "fifa_rank": 45,
+      "market_value_eur": 150000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 6800,
+      "population_m": 60.0,
+      "scores": {
+        "overall": 7.6,
+        "breakdown": {
+          "gdp_pc_score": 1.36,
+          "population_score": 2.0,
+          "klement_subtotal": 3.36,
+          "rank_score": 1.45,
+          "value_score": 1.87,
+          "confed_score": 0.5,
+          "claude_subtotal": 3.83,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 6800,
+          "population_millions": 60.0
+        }
+      }
+    },
+    {
+      "fifa_code": "SEN",
+      "name_cn": "塞内加尔",
+      "group": "I",
+      "fifa_rank": 13,
+      "market_value_eur": 400000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 1800,
+      "population_m": 18.0,
+      "scores": {
+        "overall": 7.6,
+        "breakdown": {
+          "gdp_pc_score": 0.67,
+          "population_score": 1.85,
+          "klement_subtotal": 2.52,
+          "rank_score": 2.21,
+          "value_score": 2.0,
+          "confed_score": 0.5,
+          "claude_subtotal": 4.71,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 1800,
+          "population_millions": 18.0
+        }
+      }
+    },
+    {
+      "fifa_code": "PAR",
+      "name_cn": "巴拉圭",
+      "group": "D",
+      "fifa_rank": 40,
+      "market_value_eur": 210000000,
+      "confederation": "CONMEBOL",
+      "gdp_per_capita": 6000,
+      "population_m": 7.5,
+      "scores": {
+        "overall": 7.5,
+        "breakdown": {
+          "gdp_pc_score": 1.29,
+          "population_score": 1.51,
+          "klement_subtotal": 2.8,
+          "rank_score": 1.57,
+          "value_score": 1.98,
+          "confed_score": 1.0,
+          "claude_subtotal": 4.55,
+          "injury_adj": -0.2
+        },
+        "macro_data": {
+          "gdp_per_capita": 6000,
+          "population_millions": 7.5
+        }
+      }
+    },
+    {
+      "fifa_code": "CIV",
+      "name_cn": "科特迪瓦",
+      "group": "E",
+      "fifa_rank": 33,
+      "market_value_eur": 350000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 2500,
+      "population_m": 29.0,
+      "scores": {
+        "overall": 7.4,
+        "breakdown": {
+          "gdp_pc_score": 0.84,
+          "population_score": 2.0,
+          "klement_subtotal": 2.84,
+          "rank_score": 1.74,
+          "value_score": 2.0,
+          "confed_score": 0.5,
+          "claude_subtotal": 4.24,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 2500,
+          "population_millions": 29.0
+        }
+      }
+    },
+    {
+      "fifa_code": "EGY",
+      "name_cn": "埃及",
+      "group": "G",
+      "fifa_rank": 43,
+      "market_value_eur": 200000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 3700,
+      "population_m": 113.0,
+      "scores": {
+        "overall": 7.4,
+        "breakdown": {
+          "gdp_pc_score": 1.04,
+          "population_score": 2.0,
+          "klement_subtotal": 3.04,
+          "rank_score": 1.5,
+          "value_score": 1.96,
+          "confed_score": 0.5,
+          "claude_subtotal": 3.96,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 3700,
+          "population_millions": 113.0
+        }
+      }
+    },
+    {
+      "fifa_code": "PAN",
+      "name_cn": "巴拿马",
+      "group": "L",
+      "fifa_rank": 34,
+      "market_value_eur": 80000000,
+      "confederation": "CONCACAF",
+      "gdp_per_capita": 20000,
+      "population_m": 4.5,
+      "scores": {
+        "overall": 7.4,
+        "breakdown": {
+          "gdp_pc_score": 1.92,
+          "population_score": 1.31,
+          "klement_subtotal": 3.23,
+          "rank_score": 1.71,
+          "value_score": 1.68,
+          "confed_score": 0.4,
+          "claude_subtotal": 3.8,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 20000,
+          "population_millions": 4.5
+        }
+      }
+    },
+    {
+      "fifa_code": "BIH",
+      "name_cn": "波黑",
+      "group": "B",
+      "fifa_rank": 48,
+      "market_value_eur": 210000000,
+      "confederation": "UEFA",
+      "gdp_per_capita": 7800,
+      "population_m": 3.2,
+      "scores": {
+        "overall": 7.3,
+        "breakdown": {
+          "gdp_pc_score": 1.43,
+          "population_score": 1.17,
+          "klement_subtotal": 2.61,
+          "rank_score": 1.38,
+          "value_score": 1.98,
+          "confed_score": 1.0,
+          "claude_subtotal": 4.36,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 7800,
+          "population_millions": 3.2
+        }
+      }
+    },
+    {
+      "fifa_code": "QAT",
+      "name_cn": "卡塔尔",
+      "group": "B",
+      "fifa_rank": 46,
+      "market_value_eur": 80000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 83000,
+      "population_m": 3.0,
+      "scores": {
+        "overall": 7.0,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.15,
+          "klement_subtotal": 3.15,
+          "rank_score": 1.43,
+          "value_score": 1.68,
+          "confed_score": 0.4,
+          "claude_subtotal": 3.51,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 83000,
+          "population_millions": 3.0
+        }
+      }
+    },
+    {
+      "fifa_code": "TUN",
+      "name_cn": "突尼斯",
+      "group": "F",
+      "fifa_rank": 41,
+      "market_value_eur": 120000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 4100,
+      "population_m": 12.5,
+      "scores": {
+        "overall": 7.0,
+        "breakdown": {
+          "gdp_pc_score": 1.1,
+          "population_score": 1.71,
+          "klement_subtotal": 2.8,
+          "rank_score": 1.55,
+          "value_score": 1.81,
+          "confed_score": 0.5,
+          "claude_subtotal": 3.85,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 4100,
+          "population_millions": 12.5
+        }
+      }
+    },
+    {
+      "fifa_code": "GHA",
+      "name_cn": "加纳",
+      "group": "L",
+      "fifa_rank": 50,
+      "market_value_eur": 200000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 2500,
+      "population_m": 33.0,
+      "scores": {
+        "overall": 7.0,
+        "breakdown": {
+          "gdp_pc_score": 0.84,
+          "population_score": 2.0,
+          "klement_subtotal": 2.84,
+          "rank_score": 1.33,
+          "value_score": 1.96,
+          "confed_score": 0.5,
+          "claude_subtotal": 3.79,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 2500,
+          "population_millions": 33.0
+        }
+      }
+    },
+    {
+      "fifa_code": "UZB",
+      "name_cn": "乌兹别克斯坦",
+      "group": "K",
+      "fifa_rank": 50,
+      "market_value_eur": 50000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 3300,
+      "population_m": 36.4,
+      "scores": {
+        "overall": 6.6,
+        "breakdown": {
+          "gdp_pc_score": 0.98,
+          "population_score": 2.0,
+          "klement_subtotal": 2.98,
+          "rank_score": 1.33,
+          "value_score": 1.54,
+          "confed_score": 0.4,
+          "claude_subtotal": 3.27,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 3300,
+          "population_millions": 36.4
+        }
+      }
+    },
+    {
+      "fifa_code": "IRQ",
+      "name_cn": "伊拉克",
+      "group": "I",
+      "fifa_rank": 70,
+      "market_value_eur": 50000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 5800,
+      "population_m": 46.0,
+      "scores": {
+        "overall": 6.4,
+        "breakdown": {
+          "gdp_pc_score": 1.28,
+          "population_score": 2.0,
+          "klement_subtotal": 3.28,
+          "rank_score": 0.86,
+          "value_score": 1.54,
+          "confed_score": 0.4,
+          "claude_subtotal": 2.8,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 5800,
+          "population_millions": 46.0
+        }
+      }
+    },
+    {
+      "fifa_code": "JOR",
+      "name_cn": "约旦",
+      "group": "J",
+      "fifa_rank": 49,
+      "market_value_eur": 30000000,
+      "confederation": "AFC",
+      "gdp_per_capita": 4800,
+      "population_m": 11.3,
+      "scores": {
+        "overall": 6.3,
+        "breakdown": {
+          "gdp_pc_score": 1.18,
+          "population_score": 1.67,
+          "klement_subtotal": 2.85,
+          "rank_score": 1.36,
+          "value_score": 1.38,
+          "confed_score": 0.4,
+          "claude_subtotal": 3.14,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 4800,
+          "population_millions": 11.3
+        }
+      }
+    },
+    {
+      "fifa_code": "HAI",
+      "name_cn": "海地",
+      "group": "C",
+      "fifa_rank": 47,
+      "market_value_eur": 40000000,
+      "confederation": "CONCACAF",
+      "gdp_per_capita": 1700,
+      "population_m": 11.7,
+      "scores": {
+        "overall": 5.9,
+        "breakdown": {
+          "gdp_pc_score": 0.64,
+          "population_score": 1.68,
+          "klement_subtotal": 2.32,
+          "rank_score": 1.4,
+          "value_score": 1.47,
+          "confed_score": 0.4,
+          "claude_subtotal": 3.28,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 1700,
+          "population_millions": 11.7
+        }
+      }
+    },
+    {
+      "fifa_code": "NZL",
+      "name_cn": "新西兰",
+      "group": "G",
+      "fifa_rank": 85,
+      "market_value_eur": 50000000,
+      "confederation": "OFC",
+      "gdp_per_capita": 48000,
+      "population_m": 5.3,
+      "scores": {
+        "overall": 5.9,
+        "breakdown": {
+          "gdp_pc_score": 2.0,
+          "population_score": 1.37,
+          "klement_subtotal": 3.37,
+          "rank_score": 0.5,
+          "value_score": 1.54,
+          "confed_score": 0.2,
+          "claude_subtotal": 2.24,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 48000,
+          "population_millions": 5.3
+        }
+      }
+    },
+    {
+      "fifa_code": "COD",
+      "name_cn": "刚果民主共和国",
+      "group": "K",
+      "fifa_rank": 60,
+      "market_value_eur": 120000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 700,
+      "population_m": 109.0,
+      "scores": {
+        "overall": 5.9,
+        "breakdown": {
+          "gdp_pc_score": 0.17,
+          "population_score": 2.0,
+          "klement_subtotal": 2.17,
+          "rank_score": 1.1,
+          "value_score": 1.81,
+          "confed_score": 0.5,
+          "claude_subtotal": 3.4,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 700,
+          "population_millions": 109.0
+        }
+      }
+    },
+    {
+      "fifa_code": "CUW",
+      "name_cn": "库拉索",
+      "group": "E",
+      "fifa_rank": 83,
+      "market_value_eur": 20000000,
+      "confederation": "CONCACAF",
+      "gdp_per_capita": 15000,
+      "population_m": 0.15,
+      "scores": {
+        "overall": 4.2,
+        "breakdown": {
+          "gdp_pc_score": 1.77,
+          "population_score": 0,
+          "klement_subtotal": 1.77,
+          "rank_score": 0.55,
+          "value_score": 1.26,
+          "confed_score": 0.4,
+          "claude_subtotal": 2.21,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 15000,
+          "population_millions": 0.15
+        }
+      }
+    },
+    {
+      "fifa_code": "CPV",
+      "name_cn": "佛得角",
+      "group": "H",
+      "fifa_rank": 83,
+      "market_value_eur": 30000000,
+      "confederation": "CAF",
+      "gdp_per_capita": 4000,
+      "population_m": 0.6,
+      "scores": {
+        "overall": 4.2,
+        "breakdown": {
+          "gdp_pc_score": 1.08,
+          "population_score": 0.52,
+          "klement_subtotal": 1.6,
+          "rank_score": 0.55,
+          "value_score": 1.38,
+          "confed_score": 0.5,
+          "claude_subtotal": 2.43,
+          "injury_adj": 0.0
+        },
+        "macro_data": {
+          "gdp_per_capita": 4000,
+          "population_millions": 0.6
+        }
+      }
+    }
+  ]
+}

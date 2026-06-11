@@ -1,0 +1,1943 @@
+{
+  "methodology": {
+    "prediction_model": "Elo胜率公式 + 平局模型 + 泊松进球模拟",
+    "elo_base": 1000,
+    "elo_scale_per_score_point": 100,
+    "home_advantage_elo": 30,
+    "avg_goals_per_match": 2.65,
+    "monte_carlo_iterations": 10000,
+    "draw_model": "P(draw) = 0.28 * exp(-|diff|²/800), 范围 [4%, 30%]",
+    "limitations": [
+      "未考虑球队近期状态波动",
+      "未考虑伤病实时更新",
+      "未考虑红黄牌/停赛",
+      "天气/场地因素未纳入",
+      "泊松模型假设进球独立（忽略比赛态势）"
+    ],
+    "date": "2026-06-10"
+  },
+  "match_predictions": [
+    {
+      "match_id": "A_MEX_RSA",
+      "group": "A",
+      "date": "2026-06-11",
+      "home_team": "MEX",
+      "home_name": "墨西哥",
+      "home_score": 6.7,
+      "away_team": "RSA",
+      "away_name": "南非",
+      "away_score": 5.8,
+      "venue": "墨西哥城",
+      "host_advantage": "A",
+      "prediction": {
+        "home_win": 0.5103,
+        "draw": 0.2339,
+        "away_win": 0.2558,
+        "favorite": "A",
+        "elo_diff": 120.0
+      }
+    },
+    {
+      "match_id": "A_KOR_CZE",
+      "group": "A",
+      "date": "2026-06-12",
+      "home_team": "KOR",
+      "home_name": "韩国",
+      "home_score": 6.6,
+      "away_team": "CZE",
+      "away_name": "捷克",
+      "away_score": 6.6,
+      "venue": "瓜达拉哈拉",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.36,
+        "draw": 0.28,
+        "away_win": 0.36,
+        "favorite": "draw",
+        "elo_diff": 0.0
+      }
+    },
+    {
+      "match_id": "A_CZE_RSA",
+      "group": "A",
+      "date": "2026-06-18",
+      "home_team": "CZE",
+      "home_name": "捷克",
+      "home_score": 6.6,
+      "away_team": "RSA",
+      "away_name": "南非",
+      "away_score": 5.8,
+      "venue": "亚特兰大",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4547,
+        "draw": 0.2585,
+        "away_win": 0.2869,
+        "favorite": "A",
+        "elo_diff": 80.0
+      }
+    },
+    {
+      "match_id": "A_MEX_KOR",
+      "group": "A",
+      "date": "2026-06-18",
+      "home_team": "MEX",
+      "home_name": "墨西哥",
+      "home_score": 6.7,
+      "away_team": "KOR",
+      "away_name": "韩国",
+      "away_score": 6.6,
+      "venue": "瓜达拉哈拉",
+      "host_advantage": "A",
+      "prediction": {
+        "home_win": 0.4044,
+        "draw": 0.2745,
+        "away_win": 0.3212,
+        "favorite": "A",
+        "elo_diff": 40.0
+      }
+    },
+    {
+      "match_id": "A_CZE_MEX",
+      "group": "A",
+      "date": "2026-06-24",
+      "home_team": "CZE",
+      "home_name": "捷克",
+      "home_score": 6.6,
+      "away_team": "MEX",
+      "away_name": "墨西哥",
+      "away_score": 6.7,
+      "venue": "墨西哥城",
+      "host_advantage": "B",
+      "prediction": {
+        "home_win": 0.3212,
+        "draw": 0.2745,
+        "away_win": 0.4044,
+        "favorite": "B",
+        "elo_diff": -40.0
+      }
+    },
+    {
+      "match_id": "A_RSA_KOR",
+      "group": "A",
+      "date": "2026-06-24",
+      "home_team": "RSA",
+      "home_name": "南非",
+      "home_score": 5.8,
+      "away_team": "KOR",
+      "away_name": "韩国",
+      "away_score": 6.6,
+      "venue": "蒙特雷",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2869,
+        "draw": 0.2585,
+        "away_win": 0.4547,
+        "favorite": "B",
+        "elo_diff": -80.0
+      }
+    },
+    {
+      "match_id": "B_CAN_BIH",
+      "group": "B",
+      "date": "2026-06-12",
+      "home_team": "CAN",
+      "home_name": "加拿大",
+      "home_score": 6.1,
+      "away_team": "BIH",
+      "away_name": "波黑",
+      "away_score": 6.1,
+      "venue": "多伦多",
+      "host_advantage": "A",
+      "prediction": {
+        "home_win": 0.3927,
+        "draw": 0.2769,
+        "away_win": 0.3304,
+        "favorite": "A",
+        "elo_diff": 30.0
+      }
+    },
+    {
+      "match_id": "B_QAT_SUI",
+      "group": "B",
+      "date": "2026-06-13",
+      "home_team": "QAT",
+      "home_name": "卡塔尔",
+      "home_score": 5.3,
+      "away_team": "SUI",
+      "away_name": "瑞士",
+      "away_score": 7.3,
+      "venue": "旧金山",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.1995,
+        "draw": 0.1698,
+        "away_win": 0.6307,
+        "favorite": "B",
+        "elo_diff": -200.0
+      }
+    },
+    {
+      "match_id": "B_SUI_BIH",
+      "group": "B",
+      "date": "2026-06-18",
+      "home_team": "SUI",
+      "home_name": "瑞士",
+      "home_score": 7.3,
+      "away_team": "BIH",
+      "away_name": "波黑",
+      "away_score": 6.1,
+      "venue": "洛杉矶",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.5103,
+        "draw": 0.2339,
+        "away_win": 0.2558,
+        "favorite": "A",
+        "elo_diff": 120.0
+      }
+    },
+    {
+      "match_id": "B_CAN_QAT",
+      "group": "B",
+      "date": "2026-06-18",
+      "home_team": "CAN",
+      "home_name": "加拿大",
+      "home_score": 6.1,
+      "away_team": "QAT",
+      "away_name": "卡塔尔",
+      "away_score": 5.3,
+      "venue": "温哥华",
+      "host_advantage": "A",
+      "prediction": {
+        "home_win": 0.496,
+        "draw": 0.2407,
+        "away_win": 0.2633,
+        "favorite": "A",
+        "elo_diff": 110.0
+      }
+    },
+    {
+      "match_id": "B_SUI_CAN",
+      "group": "B",
+      "date": "2026-06-24",
+      "home_team": "SUI",
+      "home_name": "瑞士",
+      "home_score": 7.3,
+      "away_team": "CAN",
+      "away_name": "加拿大",
+      "away_score": 6.1,
+      "venue": "温哥华",
+      "host_advantage": "B",
+      "prediction": {
+        "home_win": 0.4681,
+        "draw": 0.253,
+        "away_win": 0.2788,
+        "favorite": "A",
+        "elo_diff": 90.0
+      }
+    },
+    {
+      "match_id": "B_BIH_QAT",
+      "group": "B",
+      "date": "2026-06-24",
+      "home_team": "BIH",
+      "home_name": "波黑",
+      "home_score": 6.1,
+      "away_team": "QAT",
+      "away_name": "卡塔尔",
+      "away_score": 5.3,
+      "venue": "西雅图",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4547,
+        "draw": 0.2585,
+        "away_win": 0.2869,
+        "favorite": "A",
+        "elo_diff": 80.0
+      }
+    },
+    {
+      "match_id": "C_BRA_MAR",
+      "group": "C",
+      "date": "2026-06-13",
+      "home_team": "BRA",
+      "home_name": "巴西",
+      "home_score": 7.5,
+      "away_team": "MAR",
+      "away_name": "摩洛哥",
+      "away_score": 7.8,
+      "venue": "纽约/新泽西",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.3304,
+        "draw": 0.2769,
+        "away_win": 0.3927,
+        "favorite": "B",
+        "elo_diff": -30.0
+      }
+    },
+    {
+      "match_id": "C_HAI_SCO",
+      "group": "C",
+      "date": "2026-06-14",
+      "home_team": "HAI",
+      "home_name": "海地",
+      "home_score": 5.1,
+      "away_team": "SCO",
+      "away_name": "苏格兰",
+      "away_score": 6.2,
+      "venue": "波士顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2633,
+        "draw": 0.2407,
+        "away_win": 0.496,
+        "favorite": "B",
+        "elo_diff": -110.0
+      }
+    },
+    {
+      "match_id": "C_SCO_MAR",
+      "group": "C",
+      "date": "2026-06-19",
+      "home_team": "SCO",
+      "home_name": "苏格兰",
+      "home_score": 6.2,
+      "away_team": "MAR",
+      "away_name": "摩洛哥",
+      "away_score": 7.8,
+      "venue": "波士顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2269,
+        "draw": 0.2033,
+        "away_win": 0.5698,
+        "favorite": "B",
+        "elo_diff": -160.0
+      }
+    },
+    {
+      "match_id": "C_BRA_HAI",
+      "group": "C",
+      "date": "2026-06-20",
+      "home_team": "BRA",
+      "home_name": "巴西",
+      "home_score": 7.5,
+      "away_team": "HAI",
+      "away_name": "海地",
+      "away_score": 5.1,
+      "venue": "费城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.6903,
+        "draw": 0.1363,
+        "away_win": 0.1734,
+        "favorite": "A",
+        "elo_diff": 240.0
+      }
+    },
+    {
+      "match_id": "C_SCO_BRA",
+      "group": "C",
+      "date": "2026-06-24",
+      "home_team": "SCO",
+      "home_name": "苏格兰",
+      "home_score": 6.2,
+      "away_team": "BRA",
+      "away_name": "巴西",
+      "away_score": 7.5,
+      "venue": "迈阿密",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2484,
+        "draw": 0.2267,
+        "away_win": 0.5249,
+        "favorite": "B",
+        "elo_diff": -130.0
+      }
+    },
+    {
+      "match_id": "C_MAR_HAI",
+      "group": "C",
+      "date": "2026-06-24",
+      "home_team": "MAR",
+      "home_name": "摩洛哥",
+      "home_score": 7.8,
+      "away_team": "HAI",
+      "away_name": "海地",
+      "away_score": 5.1,
+      "venue": "亚特兰大",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7326,
+        "draw": 0.1126,
+        "away_win": 0.1548,
+        "favorite": "A",
+        "elo_diff": 270.0
+      }
+    },
+    {
+      "match_id": "D_USA_PAR",
+      "group": "D",
+      "date": "2026-06-13",
+      "home_team": "USA",
+      "home_name": "美国",
+      "home_score": 6.7,
+      "away_team": "PAR",
+      "away_name": "巴拉圭",
+      "away_score": 6.2,
+      "venue": "洛杉矶",
+      "host_advantage": "A",
+      "prediction": {
+        "home_win": 0.4547,
+        "draw": 0.2585,
+        "away_win": 0.2869,
+        "favorite": "A",
+        "elo_diff": 80.0
+      }
+    },
+    {
+      "match_id": "D_AUS_TUR",
+      "group": "D",
+      "date": "2026-06-14",
+      "home_team": "AUS",
+      "home_name": "澳大利亚",
+      "home_score": 6.4,
+      "away_team": "TUR",
+      "away_name": "土耳其",
+      "away_score": 7.4,
+      "venue": "温哥华",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.271,
+        "draw": 0.2471,
+        "away_win": 0.4819,
+        "favorite": "B",
+        "elo_diff": -100.0
+      }
+    },
+    {
+      "match_id": "D_TUR_PAR",
+      "group": "D",
+      "date": "2026-06-19",
+      "home_team": "TUR",
+      "home_name": "土耳其",
+      "home_score": 7.4,
+      "away_team": "PAR",
+      "away_name": "巴拉圭",
+      "away_score": 6.2,
+      "venue": "旧金山",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.5103,
+        "draw": 0.2339,
+        "away_win": 0.2558,
+        "favorite": "A",
+        "elo_diff": 120.0
+      }
+    },
+    {
+      "match_id": "D_USA_AUS",
+      "group": "D",
+      "date": "2026-06-19",
+      "home_team": "USA",
+      "home_name": "美国",
+      "home_score": 6.7,
+      "away_team": "AUS",
+      "away_name": "澳大利亚",
+      "away_score": 6.4,
+      "venue": "西雅图",
+      "host_advantage": "A",
+      "prediction": {
+        "home_win": 0.4288,
+        "draw": 0.2677,
+        "away_win": 0.3035,
+        "favorite": "A",
+        "elo_diff": 60.0
+      }
+    },
+    {
+      "match_id": "D_TUR_USA",
+      "group": "D",
+      "date": "2026-06-25",
+      "home_team": "TUR",
+      "home_name": "土耳其",
+      "home_score": 7.4,
+      "away_team": "USA",
+      "away_name": "美国",
+      "away_score": 6.7,
+      "venue": "洛杉矶",
+      "host_advantage": "B",
+      "prediction": {
+        "home_win": 0.4044,
+        "draw": 0.2745,
+        "away_win": 0.3212,
+        "favorite": "A",
+        "elo_diff": 40.0
+      }
+    },
+    {
+      "match_id": "D_PAR_AUS",
+      "group": "D",
+      "date": "2026-06-25",
+      "home_team": "PAR",
+      "home_name": "巴拉圭",
+      "home_score": 6.2,
+      "away_team": "AUS",
+      "away_name": "澳大利亚",
+      "away_score": 6.4,
+      "venue": "旧金山",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.34,
+        "draw": 0.2786,
+        "away_win": 0.3814,
+        "favorite": "B",
+        "elo_diff": -20.0
+      }
+    },
+    {
+      "match_id": "E_GER_CUW",
+      "group": "E",
+      "date": "2026-06-14",
+      "home_team": "GER",
+      "home_name": "德国",
+      "home_score": 7.9,
+      "away_team": "CUW",
+      "away_name": "库拉索",
+      "away_score": 3.6,
+      "venue": "休斯顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.8855,
+        "draw": 0.04,
+        "away_win": 0.0745,
+        "favorite": "A",
+        "elo_diff": 430.0
+      }
+    },
+    {
+      "match_id": "E_CIV_ECU",
+      "group": "E",
+      "date": "2026-06-15",
+      "home_team": "CIV",
+      "home_name": "科特迪瓦",
+      "home_score": 6.5,
+      "away_team": "ECU",
+      "away_name": "厄瓜多尔",
+      "away_score": 7.1,
+      "venue": "费城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.3035,
+        "draw": 0.2677,
+        "away_win": 0.4288,
+        "favorite": "B",
+        "elo_diff": -60.0
+      }
+    },
+    {
+      "match_id": "E_GER_CIV",
+      "group": "E",
+      "date": "2026-06-20",
+      "home_team": "GER",
+      "home_name": "德国",
+      "home_score": 7.9,
+      "away_team": "CIV",
+      "away_name": "科特迪瓦",
+      "away_score": 6.5,
+      "venue": "多伦多",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.5397,
+        "draw": 0.2192,
+        "away_win": 0.2411,
+        "favorite": "A",
+        "elo_diff": 140.0
+      }
+    },
+    {
+      "match_id": "E_ECU_CUW",
+      "group": "E",
+      "date": "2026-06-21",
+      "home_team": "ECU",
+      "home_name": "厄瓜多尔",
+      "home_score": 7.1,
+      "away_team": "CUW",
+      "away_name": "库拉索",
+      "away_score": 3.6,
+      "venue": "堪萨斯城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.8289,
+        "draw": 0.0606,
+        "away_win": 0.1105,
+        "favorite": "A",
+        "elo_diff": 350.0
+      }
+    },
+    {
+      "match_id": "E_ECU_GER",
+      "group": "E",
+      "date": "2026-06-25",
+      "home_team": "ECU",
+      "home_name": "厄瓜多尔",
+      "home_score": 7.1,
+      "away_team": "GER",
+      "away_name": "德国",
+      "away_score": 7.9,
+      "venue": "纽约/新泽西",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2869,
+        "draw": 0.2585,
+        "away_win": 0.4547,
+        "favorite": "B",
+        "elo_diff": -80.0
+      }
+    },
+    {
+      "match_id": "E_CUW_CIV",
+      "group": "E",
+      "date": "2026-06-25",
+      "home_team": "CUW",
+      "home_name": "库拉索",
+      "home_score": 3.6,
+      "away_team": "CIV",
+      "away_name": "科特迪瓦",
+      "away_score": 6.5,
+      "venue": "费城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.143,
+        "draw": 0.0979,
+        "away_win": 0.7591,
+        "favorite": "B",
+        "elo_diff": -290.0
+      }
+    },
+    {
+      "match_id": "F_NED_JPN",
+      "group": "F",
+      "date": "2026-06-14",
+      "home_team": "NED",
+      "home_name": "荷兰",
+      "home_score": 7.8,
+      "away_team": "JPN",
+      "away_name": "日本",
+      "away_score": 7.0,
+      "venue": "达拉斯",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4547,
+        "draw": 0.2585,
+        "away_win": 0.2869,
+        "favorite": "A",
+        "elo_diff": 80.0
+      }
+    },
+    {
+      "match_id": "F_SWE_TUN",
+      "group": "F",
+      "date": "2026-06-15",
+      "home_team": "SWE",
+      "home_name": "瑞典",
+      "home_score": 6.6,
+      "away_team": "TUN",
+      "away_name": "突尼斯",
+      "away_score": 5.9,
+      "venue": "蒙特雷",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4415,
+        "draw": 0.2634,
+        "away_win": 0.2951,
+        "favorite": "A",
+        "elo_diff": 70.0
+      }
+    },
+    {
+      "match_id": "F_NED_SWE",
+      "group": "F",
+      "date": "2026-06-20",
+      "home_team": "NED",
+      "home_name": "荷兰",
+      "home_score": 7.8,
+      "away_team": "SWE",
+      "away_name": "瑞典",
+      "away_score": 6.6,
+      "venue": "休斯顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.5103,
+        "draw": 0.2339,
+        "away_win": 0.2558,
+        "favorite": "A",
+        "elo_diff": 120.0
+      }
+    },
+    {
+      "match_id": "F_TUN_JPN",
+      "group": "F",
+      "date": "2026-06-20",
+      "home_team": "TUN",
+      "home_name": "突尼斯",
+      "home_score": 5.9,
+      "away_team": "JPN",
+      "away_name": "日本",
+      "away_score": 7.0,
+      "venue": "蒙特雷",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2633,
+        "draw": 0.2407,
+        "away_win": 0.496,
+        "favorite": "B",
+        "elo_diff": -110.0
+      }
+    },
+    {
+      "match_id": "F_JPN_SWE",
+      "group": "F",
+      "date": "2026-06-25",
+      "home_team": "JPN",
+      "home_name": "日本",
+      "home_score": 7.0,
+      "away_team": "SWE",
+      "away_name": "瑞典",
+      "away_score": 6.6,
+      "venue": "达拉斯",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4044,
+        "draw": 0.2745,
+        "away_win": 0.3212,
+        "favorite": "A",
+        "elo_diff": 40.0
+      }
+    },
+    {
+      "match_id": "F_TUN_NED",
+      "group": "F",
+      "date": "2026-06-25",
+      "home_team": "TUN",
+      "home_name": "突尼斯",
+      "home_score": 5.9,
+      "away_team": "NED",
+      "away_name": "荷兰",
+      "away_score": 7.8,
+      "venue": "堪萨斯城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2062,
+        "draw": 0.1783,
+        "away_win": 0.6155,
+        "favorite": "B",
+        "elo_diff": -190.0
+      }
+    },
+    {
+      "match_id": "G_BEL_EGY",
+      "group": "G",
+      "date": "2026-06-15",
+      "home_team": "BEL",
+      "home_name": "比利时",
+      "home_score": 7.5,
+      "away_team": "EGY",
+      "away_name": "埃及",
+      "away_score": 6.0,
+      "venue": "西雅图",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.5547,
+        "draw": 0.2114,
+        "away_win": 0.2339,
+        "favorite": "A",
+        "elo_diff": 150.0
+      }
+    },
+    {
+      "match_id": "G_IRN_NZL",
+      "group": "G",
+      "date": "2026-06-16",
+      "home_team": "IRN",
+      "home_name": "伊朗",
+      "home_score": 6.6,
+      "away_team": "NZL",
+      "away_name": "新西兰",
+      "away_score": 3.3,
+      "venue": "洛杉矶",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.8074,
+        "draw": 0.0718,
+        "away_win": 0.1208,
+        "favorite": "A",
+        "elo_diff": 330.0
+      }
+    },
+    {
+      "match_id": "G_BEL_IRN",
+      "group": "G",
+      "date": "2026-06-21",
+      "home_team": "BEL",
+      "home_name": "比利时",
+      "home_score": 7.5,
+      "away_team": "IRN",
+      "away_name": "伊朗",
+      "away_score": 6.6,
+      "venue": "洛杉矶",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4681,
+        "draw": 0.253,
+        "away_win": 0.2788,
+        "favorite": "A",
+        "elo_diff": 90.0
+      }
+    },
+    {
+      "match_id": "G_NZL_EGY",
+      "group": "G",
+      "date": "2026-06-22",
+      "home_team": "NZL",
+      "home_name": "新西兰",
+      "home_score": 3.3,
+      "away_team": "EGY",
+      "away_name": "埃及",
+      "away_score": 6.0,
+      "venue": "温哥华",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.1548,
+        "draw": 0.1126,
+        "away_win": 0.7326,
+        "favorite": "B",
+        "elo_diff": -270.0
+      }
+    },
+    {
+      "match_id": "G_EGY_IRN",
+      "group": "G",
+      "date": "2026-06-27",
+      "home_team": "EGY",
+      "home_name": "埃及",
+      "home_score": 6.0,
+      "away_team": "IRN",
+      "away_name": "伊朗",
+      "away_score": 6.6,
+      "venue": "西雅图",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.3035,
+        "draw": 0.2677,
+        "away_win": 0.4288,
+        "favorite": "B",
+        "elo_diff": -60.0
+      }
+    },
+    {
+      "match_id": "G_NZL_BEL",
+      "group": "G",
+      "date": "2026-06-27",
+      "home_team": "NZL",
+      "home_name": "新西兰",
+      "home_score": 3.3,
+      "away_team": "BEL",
+      "away_name": "比利时",
+      "away_score": 7.5,
+      "venue": "温哥华",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.0786,
+        "draw": 0.04,
+        "away_win": 0.8814,
+        "favorite": "B",
+        "elo_diff": -420.0
+      }
+    },
+    {
+      "match_id": "H_ESP_CPV",
+      "group": "H",
+      "date": "2026-06-15",
+      "home_team": "ESP",
+      "home_name": "西班牙",
+      "home_score": 8.3,
+      "away_team": "CPV",
+      "away_name": "佛得角",
+      "away_score": 4.0,
+      "venue": "亚特兰大",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.8855,
+        "draw": 0.04,
+        "away_win": 0.0745,
+        "favorite": "A",
+        "elo_diff": 430.0
+      }
+    },
+    {
+      "match_id": "H_KSA_URU",
+      "group": "H",
+      "date": "2026-06-15",
+      "home_team": "KSA",
+      "home_name": "沙特阿拉伯",
+      "home_score": 5.5,
+      "away_team": "URU",
+      "away_name": "乌拉圭",
+      "away_score": 7.5,
+      "venue": "迈阿密",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.1995,
+        "draw": 0.1698,
+        "away_win": 0.6307,
+        "favorite": "B",
+        "elo_diff": -200.0
+      }
+    },
+    {
+      "match_id": "H_ESP_KSA",
+      "group": "H",
+      "date": "2026-06-21",
+      "home_team": "ESP",
+      "home_name": "西班牙",
+      "home_score": 8.3,
+      "away_team": "KSA",
+      "away_name": "沙特阿拉伯",
+      "away_score": 5.5,
+      "venue": "亚特兰大",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7461,
+        "draw": 0.1051,
+        "away_win": 0.1489,
+        "favorite": "A",
+        "elo_diff": 280.0
+      }
+    },
+    {
+      "match_id": "H_URU_CPV",
+      "group": "H",
+      "date": "2026-06-21",
+      "home_team": "URU",
+      "home_name": "乌拉圭",
+      "home_score": 7.5,
+      "away_team": "CPV",
+      "away_name": "佛得角",
+      "away_score": 4.0,
+      "venue": "迈阿密",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.8289,
+        "draw": 0.0606,
+        "away_win": 0.1105,
+        "favorite": "A",
+        "elo_diff": 350.0
+      }
+    },
+    {
+      "match_id": "H_URU_ESP",
+      "group": "H",
+      "date": "2026-06-26",
+      "home_team": "URU",
+      "home_name": "乌拉圭",
+      "home_score": 7.5,
+      "away_team": "ESP",
+      "away_name": "西班牙",
+      "away_score": 8.3,
+      "venue": "瓜达拉哈拉",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2869,
+        "draw": 0.2585,
+        "away_win": 0.4547,
+        "favorite": "B",
+        "elo_diff": -80.0
+      }
+    },
+    {
+      "match_id": "H_CPV_KSA",
+      "group": "H",
+      "date": "2026-06-26",
+      "home_team": "CPV",
+      "home_name": "佛得角",
+      "home_score": 4.0,
+      "away_team": "KSA",
+      "away_name": "沙特阿拉伯",
+      "away_score": 5.5,
+      "venue": "休斯顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2339,
+        "draw": 0.2114,
+        "away_win": 0.5547,
+        "favorite": "B",
+        "elo_diff": -150.0
+      }
+    },
+    {
+      "match_id": "I_FRA_SEN",
+      "group": "I",
+      "date": "2026-06-16",
+      "home_team": "FRA",
+      "home_name": "法国",
+      "home_score": 8.2,
+      "away_team": "SEN",
+      "away_name": "塞内加尔",
+      "away_score": 7.4,
+      "venue": "纽约/新泽西",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4547,
+        "draw": 0.2585,
+        "away_win": 0.2869,
+        "favorite": "A",
+        "elo_diff": 80.0
+      }
+    },
+    {
+      "match_id": "I_IRQ_NOR",
+      "group": "I",
+      "date": "2026-06-16",
+      "home_team": "IRQ",
+      "home_name": "伊拉克",
+      "home_score": 4.3,
+      "away_team": "NOR",
+      "away_name": "挪威",
+      "away_score": 7.2,
+      "venue": "波士顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.143,
+        "draw": 0.0979,
+        "away_win": 0.7591,
+        "favorite": "B",
+        "elo_diff": -290.0
+      }
+    },
+    {
+      "match_id": "I_FRA_IRQ",
+      "group": "I",
+      "date": "2026-06-22",
+      "home_team": "FRA",
+      "home_name": "法国",
+      "home_score": 8.2,
+      "away_team": "IRQ",
+      "away_name": "伊拉克",
+      "away_score": 4.3,
+      "venue": "费城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.8664,
+        "draw": 0.0418,
+        "away_win": 0.0918,
+        "favorite": "A",
+        "elo_diff": 390.0
+      }
+    },
+    {
+      "match_id": "I_NOR_SEN",
+      "group": "I",
+      "date": "2026-06-23",
+      "home_team": "NOR",
+      "home_name": "挪威",
+      "home_score": 7.2,
+      "away_team": "SEN",
+      "away_name": "塞内加尔",
+      "away_score": 7.4,
+      "venue": "纽约/新泽西",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.34,
+        "draw": 0.2786,
+        "away_win": 0.3814,
+        "favorite": "B",
+        "elo_diff": -20.0
+      }
+    },
+    {
+      "match_id": "I_NOR_FRA",
+      "group": "I",
+      "date": "2026-06-26",
+      "home_team": "NOR",
+      "home_name": "挪威",
+      "home_score": 7.2,
+      "away_team": "FRA",
+      "away_name": "法国",
+      "away_score": 8.2,
+      "venue": "波士顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.271,
+        "draw": 0.2471,
+        "away_win": 0.4819,
+        "favorite": "B",
+        "elo_diff": -100.0
+      }
+    },
+    {
+      "match_id": "I_SEN_IRQ",
+      "group": "I",
+      "date": "2026-06-26",
+      "home_team": "SEN",
+      "home_name": "塞内加尔",
+      "home_score": 7.4,
+      "away_team": "IRQ",
+      "away_name": "伊拉克",
+      "away_score": 4.3,
+      "venue": "多伦多",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7841,
+        "draw": 0.0842,
+        "away_win": 0.1316,
+        "favorite": "A",
+        "elo_diff": 310.0
+      }
+    },
+    {
+      "match_id": "J_ARG_ALG",
+      "group": "J",
+      "date": "2026-06-17",
+      "home_team": "ARG",
+      "home_name": "阿根廷",
+      "home_score": 8.5,
+      "away_team": "ALG",
+      "away_name": "阿尔及利亚",
+      "away_score": 6.7,
+      "venue": "堪萨斯城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.6003,
+        "draw": 0.1868,
+        "away_win": 0.213,
+        "favorite": "A",
+        "elo_diff": 180.0
+      }
+    },
+    {
+      "match_id": "J_AUT_JOR",
+      "group": "J",
+      "date": "2026-06-17",
+      "home_team": "AUT",
+      "home_name": "奥地利",
+      "home_score": 7.5,
+      "away_team": "JOR",
+      "away_name": "约旦",
+      "away_score": 4.9,
+      "venue": "旧金山",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7188,
+        "draw": 0.1203,
+        "away_win": 0.1609,
+        "favorite": "A",
+        "elo_diff": 260.0
+      }
+    },
+    {
+      "match_id": "J_ARG_AUT",
+      "group": "J",
+      "date": "2026-06-22",
+      "home_team": "ARG",
+      "home_name": "阿根廷",
+      "home_score": 8.5,
+      "away_team": "AUT",
+      "away_name": "奥地利",
+      "away_score": 7.5,
+      "venue": "达拉斯",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.4819,
+        "draw": 0.2471,
+        "away_win": 0.271,
+        "favorite": "A",
+        "elo_diff": 100.0
+      }
+    },
+    {
+      "match_id": "J_JOR_ALG",
+      "group": "J",
+      "date": "2026-06-23",
+      "home_team": "JOR",
+      "home_name": "约旦",
+      "home_score": 4.9,
+      "away_team": "ALG",
+      "away_name": "阿尔及利亚",
+      "away_score": 6.7,
+      "venue": "旧金山",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.213,
+        "draw": 0.1868,
+        "away_win": 0.6003,
+        "favorite": "B",
+        "elo_diff": -180.0
+      }
+    },
+    {
+      "match_id": "J_JOR_ARG",
+      "group": "J",
+      "date": "2026-06-28",
+      "home_team": "JOR",
+      "home_name": "约旦",
+      "home_score": 4.9,
+      "away_team": "ARG",
+      "away_name": "阿根廷",
+      "away_score": 8.5,
+      "venue": "达拉斯",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.1056,
+        "draw": 0.0554,
+        "away_win": 0.839,
+        "favorite": "B",
+        "elo_diff": -360.0
+      }
+    },
+    {
+      "match_id": "J_ALG_AUT",
+      "group": "J",
+      "date": "2026-06-28",
+      "home_team": "ALG",
+      "home_name": "阿尔及利亚",
+      "home_score": 6.7,
+      "away_team": "AUT",
+      "away_name": "奥地利",
+      "away_score": 7.5,
+      "venue": "堪萨斯城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2869,
+        "draw": 0.2585,
+        "away_win": 0.4547,
+        "favorite": "B",
+        "elo_diff": -80.0
+      }
+    },
+    {
+      "match_id": "K_POR_COD",
+      "group": "K",
+      "date": "2026-06-17",
+      "home_team": "POR",
+      "home_name": "葡萄牙",
+      "home_score": 7.8,
+      "away_team": "COD",
+      "away_name": "刚果民主共和国",
+      "away_score": 5.2,
+      "venue": "休斯顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7188,
+        "draw": 0.1203,
+        "away_win": 0.1609,
+        "favorite": "A",
+        "elo_diff": 260.0
+      }
+    },
+    {
+      "match_id": "K_UZB_COL",
+      "group": "K",
+      "date": "2026-06-18",
+      "home_team": "UZB",
+      "home_name": "乌兹别克斯坦",
+      "home_score": 5.0,
+      "away_team": "COL",
+      "away_name": "哥伦比亚",
+      "away_score": 7.8,
+      "venue": "墨西哥城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.1489,
+        "draw": 0.1051,
+        "away_win": 0.7461,
+        "favorite": "B",
+        "elo_diff": -280.0
+      }
+    },
+    {
+      "match_id": "K_POR_UZB",
+      "group": "K",
+      "date": "2026-06-23",
+      "home_team": "POR",
+      "home_name": "葡萄牙",
+      "home_score": 7.8,
+      "away_team": "UZB",
+      "away_name": "乌兹别克斯坦",
+      "away_score": 5.0,
+      "venue": "休斯顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7461,
+        "draw": 0.1051,
+        "away_win": 0.1489,
+        "favorite": "A",
+        "elo_diff": 280.0
+      }
+    },
+    {
+      "match_id": "K_COL_COD",
+      "group": "K",
+      "date": "2026-06-24",
+      "home_team": "COL",
+      "home_name": "哥伦比亚",
+      "home_score": 7.8,
+      "away_team": "COD",
+      "away_name": "刚果民主共和国",
+      "away_score": 5.2,
+      "venue": "瓜达拉哈拉",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.7188,
+        "draw": 0.1203,
+        "away_win": 0.1609,
+        "favorite": "A",
+        "elo_diff": 260.0
+      }
+    },
+    {
+      "match_id": "K_COL_POR",
+      "group": "K",
+      "date": "2026-06-28",
+      "home_team": "COL",
+      "home_name": "哥伦比亚",
+      "home_score": 7.8,
+      "away_team": "POR",
+      "away_name": "葡萄牙",
+      "away_score": 7.8,
+      "venue": "迈阿密",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.36,
+        "draw": 0.28,
+        "away_win": 0.36,
+        "favorite": "draw",
+        "elo_diff": 0.0
+      }
+    },
+    {
+      "match_id": "K_COD_UZB",
+      "group": "K",
+      "date": "2026-06-28",
+      "home_team": "COD",
+      "home_name": "刚果民主共和国",
+      "home_score": 5.2,
+      "away_team": "UZB",
+      "away_name": "乌兹别克斯坦",
+      "away_score": 5.0,
+      "venue": "亚特兰大",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.3814,
+        "draw": 0.2786,
+        "away_win": 0.34,
+        "favorite": "A",
+        "elo_diff": 20.0
+      }
+    },
+    {
+      "match_id": "L_ENG_CRO",
+      "group": "L",
+      "date": "2026-06-17",
+      "home_team": "ENG",
+      "home_name": "英格兰",
+      "home_score": 7.7,
+      "away_team": "CRO",
+      "away_name": "克罗地亚",
+      "away_score": 7.6,
+      "venue": "达拉斯",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.3705,
+        "draw": 0.2797,
+        "away_win": 0.3498,
+        "favorite": "A",
+        "elo_diff": 10.0
+      }
+    },
+    {
+      "match_id": "L_GHA_PAN",
+      "group": "L",
+      "date": "2026-06-18",
+      "home_team": "GHA",
+      "home_name": "加纳",
+      "home_score": 5.8,
+      "away_team": "PAN",
+      "away_name": "巴拿马",
+      "away_score": 5.8,
+      "venue": "多伦多",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.36,
+        "draw": 0.28,
+        "away_win": 0.36,
+        "favorite": "draw",
+        "elo_diff": 0.0
+      }
+    },
+    {
+      "match_id": "L_ENG_GHA",
+      "group": "L",
+      "date": "2026-06-23",
+      "home_team": "ENG",
+      "home_name": "英格兰",
+      "home_score": 7.7,
+      "away_team": "GHA",
+      "away_name": "加纳",
+      "away_score": 5.8,
+      "venue": "波士顿",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.6155,
+        "draw": 0.1783,
+        "away_win": 0.2062,
+        "favorite": "A",
+        "elo_diff": 190.0
+      }
+    },
+    {
+      "match_id": "L_PAN_CRO",
+      "group": "L",
+      "date": "2026-06-24",
+      "home_team": "PAN",
+      "home_name": "巴拿马",
+      "home_score": 5.8,
+      "away_team": "CRO",
+      "away_name": "克罗地亚",
+      "away_score": 7.6,
+      "venue": "多伦多",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.213,
+        "draw": 0.1868,
+        "away_win": 0.6003,
+        "favorite": "B",
+        "elo_diff": -180.0
+      }
+    },
+    {
+      "match_id": "L_PAN_ENG",
+      "group": "L",
+      "date": "2026-06-27",
+      "home_team": "PAN",
+      "home_name": "巴拿马",
+      "home_score": 5.8,
+      "away_team": "ENG",
+      "away_name": "英格兰",
+      "away_score": 7.7,
+      "venue": "纽约/新泽西",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.2062,
+        "draw": 0.1783,
+        "away_win": 0.6155,
+        "favorite": "B",
+        "elo_diff": -190.0
+      }
+    },
+    {
+      "match_id": "L_CRO_GHA",
+      "group": "L",
+      "date": "2026-06-27",
+      "home_team": "CRO",
+      "home_name": "克罗地亚",
+      "home_score": 7.6,
+      "away_team": "GHA",
+      "away_name": "加纳",
+      "away_score": 5.8,
+      "venue": "费城",
+      "host_advantage": null,
+      "prediction": {
+        "home_win": 0.6003,
+        "draw": 0.1868,
+        "away_win": 0.213,
+        "favorite": "A",
+        "elo_diff": 180.0
+      }
+    }
+  ],
+  "monte_carlo": {
+    "CZE": {
+      "fifa_code": "CZE",
+      "name_cn": "捷克",
+      "group": "A",
+      "avg_points": 4.22,
+      "avg_gf": 4.16,
+      "avg_ga": 4.03,
+      "advance_prob": 50.9,
+      "win_group_prob": 25.0
+    },
+    "MEX": {
+      "fifa_code": "MEX",
+      "name_cn": "墨西哥",
+      "group": "A",
+      "avg_points": 4.88,
+      "avg_gf": 4.85,
+      "avg_ga": 3.74,
+      "advance_prob": 64.2,
+      "win_group_prob": 36.7
+    },
+    "RSA": {
+      "fifa_code": "RSA",
+      "name_cn": "南非",
+      "group": "A",
+      "avg_points": 3.24,
+      "avg_gf": 3.49,
+      "avg_ga": 4.81,
+      "advance_prob": 34.0,
+      "win_group_prob": 13.7
+    },
+    "KOR": {
+      "fifa_code": "KOR",
+      "name_cn": "韩国",
+      "group": "A",
+      "avg_points": 4.15,
+      "avg_gf": 4.12,
+      "avg_ga": 4.05,
+      "advance_prob": 50.8,
+      "win_group_prob": 24.6
+    },
+    "SUI": {
+      "fifa_code": "SUI",
+      "name_cn": "瑞士",
+      "group": "B",
+      "avg_points": 5.26,
+      "avg_gf": 5.01,
+      "avg_ga": 3.35,
+      "advance_prob": 70.4,
+      "win_group_prob": 42.6
+    },
+    "CAN": {
+      "fifa_code": "CAN",
+      "name_cn": "加拿大",
+      "group": "B",
+      "avg_points": 4.48,
+      "avg_gf": 4.54,
+      "avg_ga": 4.03,
+      "advance_prob": 57.1,
+      "win_group_prob": 27.7
+    },
+    "BIH": {
+      "fifa_code": "BIH",
+      "name_cn": "波黑",
+      "group": "B",
+      "avg_points": 3.9,
+      "avg_gf": 3.93,
+      "avg_ga": 4.26,
+      "advance_prob": 45.0,
+      "win_group_prob": 20.1
+    },
+    "QAT": {
+      "fifa_code": "QAT",
+      "name_cn": "卡塔尔",
+      "group": "B",
+      "avg_points": 2.92,
+      "avg_gf": 3.25,
+      "avg_ga": 5.1,
+      "advance_prob": 27.5,
+      "win_group_prob": 9.7
+    },
+    "SCO": {
+      "fifa_code": "SCO",
+      "name_cn": "苏格兰",
+      "group": "C",
+      "avg_points": 3.72,
+      "avg_gf": 3.76,
+      "avg_ga": 4.35,
+      "advance_prob": 41.1,
+      "win_group_prob": 16.3
+    },
+    "BRA": {
+      "fifa_code": "BRA",
+      "name_cn": "巴西",
+      "group": "C",
+      "avg_points": 5.1,
+      "avg_gf": 4.82,
+      "avg_ga": 3.38,
+      "advance_prob": 68.4,
+      "win_group_prob": 36.2
+    },
+    "MAR": {
+      "fifa_code": "MAR",
+      "name_cn": "摩洛哥",
+      "group": "C",
+      "avg_points": 5.39,
+      "avg_gf": 5.09,
+      "avg_ga": 3.18,
+      "advance_prob": 71.7,
+      "win_group_prob": 41.9
+    },
+    "HAI": {
+      "fifa_code": "HAI",
+      "name_cn": "海地",
+      "group": "C",
+      "avg_points": 2.37,
+      "avg_gf": 2.84,
+      "avg_ga": 5.6,
+      "advance_prob": 18.8,
+      "win_group_prob": 5.6
+    },
+    "TUR": {
+      "fifa_code": "TUR",
+      "name_cn": "土耳其",
+      "group": "D",
+      "avg_points": 4.76,
+      "avg_gf": 4.58,
+      "avg_ga": 3.64,
+      "advance_prob": 61.4,
+      "win_group_prob": 33.6
+    },
+    "AUS": {
+      "fifa_code": "AUS",
+      "name_cn": "澳大利亚",
+      "group": "D",
+      "avg_points": 3.69,
+      "avg_gf": 3.77,
+      "avg_ga": 4.41,
+      "advance_prob": 42.2,
+      "win_group_prob": 18.5
+    },
+    "USA": {
+      "fifa_code": "USA",
+      "name_cn": "美国",
+      "group": "D",
+      "avg_points": 4.55,
+      "avg_gf": 4.61,
+      "avg_ga": 3.98,
+      "advance_prob": 58.0,
+      "win_group_prob": 31.3
+    },
+    "PAR": {
+      "fifa_code": "PAR",
+      "name_cn": "巴拉圭",
+      "group": "D",
+      "avg_points": 3.5,
+      "avg_gf": 3.61,
+      "avg_ga": 4.53,
+      "advance_prob": 38.4,
+      "win_group_prob": 16.6
+    },
+    "GER": {
+      "fifa_code": "GER",
+      "name_cn": "德国",
+      "group": "E",
+      "avg_points": 5.92,
+      "avg_gf": 5.97,
+      "avg_ga": 2.86,
+      "advance_prob": 77.1,
+      "win_group_prob": 46.4
+    },
+    "CIV": {
+      "fifa_code": "CIV",
+      "name_cn": "科特迪瓦",
+      "group": "E",
+      "avg_points": 4.64,
+      "avg_gf": 4.71,
+      "avg_ga": 3.78,
+      "advance_prob": 53.6,
+      "win_group_prob": 21.7
+    },
+    "CUW": {
+      "fifa_code": "CUW",
+      "name_cn": "库拉索",
+      "group": "E",
+      "avg_points": 1.05,
+      "avg_gf": 1.99,
+      "avg_ga": 7.93,
+      "advance_prob": 3.6,
+      "win_group_prob": 0.6
+    },
+    "ECU": {
+      "fifa_code": "ECU",
+      "name_cn": "厄瓜多尔",
+      "group": "E",
+      "avg_points": 5.21,
+      "avg_gf": 5.25,
+      "avg_ga": 3.35,
+      "advance_prob": 65.6,
+      "win_group_prob": 31.3
+    },
+    "TUN": {
+      "fifa_code": "TUN",
+      "name_cn": "突尼斯",
+      "group": "F",
+      "avg_points": 3.11,
+      "avg_gf": 3.31,
+      "avg_ga": 4.79,
+      "advance_prob": 31.3,
+      "win_group_prob": 11.8
+    },
+    "NED": {
+      "fifa_code": "NED",
+      "name_cn": "荷兰",
+      "group": "F",
+      "avg_points": 5.17,
+      "avg_gf": 4.8,
+      "avg_ga": 3.29,
+      "advance_prob": 69.3,
+      "win_group_prob": 41.9
+    },
+    "SWE": {
+      "fifa_code": "SWE",
+      "name_cn": "瑞典",
+      "group": "F",
+      "avg_points": 3.94,
+      "avg_gf": 3.86,
+      "avg_ga": 4.14,
+      "advance_prob": 46.5,
+      "win_group_prob": 20.8
+    },
+    "JPN": {
+      "fifa_code": "JPN",
+      "name_cn": "日本",
+      "group": "F",
+      "avg_points": 4.28,
+      "avg_gf": 4.15,
+      "avg_ga": 3.88,
+      "advance_prob": 53.0,
+      "win_group_prob": 25.5
+    },
+    "IRN": {
+      "fifa_code": "IRN",
+      "name_cn": "伊朗",
+      "group": "G",
+      "avg_points": 5.2,
+      "avg_gf": 5.29,
+      "avg_ga": 3.37,
+      "advance_prob": 66.3,
+      "win_group_prob": 30.3
+    },
+    "EGY": {
+      "fifa_code": "EGY",
+      "name_cn": "埃及",
+      "group": "G",
+      "avg_points": 4.58,
+      "avg_gf": 4.68,
+      "avg_ga": 3.84,
+      "advance_prob": 51.2,
+      "win_group_prob": 19.9
+    },
+    "BEL": {
+      "fifa_code": "BEL",
+      "name_cn": "比利时",
+      "group": "G",
+      "avg_points": 6.04,
+      "avg_gf": 6.19,
+      "avg_ga": 2.83,
+      "advance_prob": 79.1,
+      "win_group_prob": 49.2
+    },
+    "NZL": {
+      "fifa_code": "NZL",
+      "name_cn": "新西兰",
+      "group": "G",
+      "avg_points": 1.02,
+      "avg_gf": 1.98,
+      "avg_ga": 8.09,
+      "advance_prob": 3.4,
+      "win_group_prob": 0.6
+    },
+    "URU": {
+      "fifa_code": "URU",
+      "name_cn": "乌拉圭",
+      "group": "H",
+      "avg_points": 5.57,
+      "avg_gf": 5.5,
+      "avg_ga": 3.14,
+      "advance_prob": 76.8,
+      "win_group_prob": 37.1
+    },
+    "CPV": {
+      "fifa_code": "CPV",
+      "name_cn": "佛得角",
+      "group": "H",
+      "avg_points": 1.53,
+      "avg_gf": 2.3,
+      "avg_ga": 7.05,
+      "advance_prob": 7.2,
+      "win_group_prob": 1.4
+    },
+    "ESP": {
+      "fifa_code": "ESP",
+      "name_cn": "西班牙",
+      "group": "H",
+      "avg_points": 6.22,
+      "avg_gf": 6.2,
+      "avg_ga": 2.73,
+      "advance_prob": 84.4,
+      "win_group_prob": 51.6
+    },
+    "KSA": {
+      "fifa_code": "KSA",
+      "name_cn": "沙特阿拉伯",
+      "group": "H",
+      "avg_points": 3.47,
+      "avg_gf": 3.67,
+      "avg_ga": 4.75,
+      "advance_prob": 31.7,
+      "win_group_prob": 9.8
+    },
+    "FRA": {
+      "fifa_code": "FRA",
+      "name_cn": "法国",
+      "group": "I",
+      "avg_points": 5.64,
+      "avg_gf": 5.49,
+      "avg_ga": 3.06,
+      "advance_prob": 73.7,
+      "win_group_prob": 42.8
+    },
+    "SEN": {
+      "fifa_code": "SEN",
+      "name_cn": "塞内加尔",
+      "group": "I",
+      "avg_points": 4.94,
+      "avg_gf": 4.85,
+      "avg_ga": 3.52,
+      "advance_prob": 61.9,
+      "win_group_prob": 29.6
+    },
+    "NOR": {
+      "fifa_code": "NOR",
+      "name_cn": "挪威",
+      "group": "I",
+      "avg_points": 4.73,
+      "avg_gf": 4.68,
+      "avg_ga": 3.65,
+      "advance_prob": 57.5,
+      "win_group_prob": 26.1
+    },
+    "IRQ": {
+      "fifa_code": "IRQ",
+      "name_cn": "伊拉克",
+      "group": "I",
+      "avg_points": 1.42,
+      "avg_gf": 2.25,
+      "avg_ga": 7.04,
+      "advance_prob": 6.9,
+      "win_group_prob": 1.5
+    },
+    "ARG": {
+      "fifa_code": "ARG",
+      "name_cn": "阿根廷",
+      "group": "J",
+      "avg_points": 5.73,
+      "avg_gf": 5.44,
+      "avg_ga": 2.96,
+      "advance_prob": 76.7,
+      "win_group_prob": 47.7
+    },
+    "AUT": {
+      "fifa_code": "AUT",
+      "name_cn": "奥地利",
+      "group": "J",
+      "avg_points": 4.87,
+      "avg_gf": 4.64,
+      "avg_ga": 3.51,
+      "advance_prob": 62.9,
+      "win_group_prob": 29.7
+    },
+    "JOR": {
+      "fifa_code": "JOR",
+      "name_cn": "约旦",
+      "group": "J",
+      "avg_points": 1.98,
+      "avg_gf": 2.59,
+      "avg_ga": 6.07,
+      "advance_prob": 13.8,
+      "win_group_prob": 3.6
+    },
+    "ALG": {
+      "fifa_code": "ALG",
+      "name_cn": "阿尔及利亚",
+      "group": "J",
+      "avg_points": 4.05,
+      "avg_gf": 4.0,
+      "avg_ga": 4.12,
+      "advance_prob": 46.6,
+      "win_group_prob": 19.0
+    },
+    "COL": {
+      "fifa_code": "COL",
+      "name_cn": "哥伦比亚",
+      "group": "K",
+      "avg_points": 5.62,
+      "avg_gf": 5.39,
+      "avg_ga": 3.08,
+      "advance_prob": 77.2,
+      "win_group_prob": 43.2
+    },
+    "POR": {
+      "fifa_code": "POR",
+      "name_cn": "葡萄牙",
+      "group": "K",
+      "avg_points": 5.64,
+      "avg_gf": 5.41,
+      "avg_ga": 3.06,
+      "advance_prob": 77.3,
+      "win_group_prob": 43.4
+    },
+    "UZB": {
+      "fifa_code": "UZB",
+      "name_cn": "乌兹别克斯坦",
+      "group": "K",
+      "avg_points": 2.57,
+      "avg_gf": 3.0,
+      "avg_ga": 5.54,
+      "advance_prob": 20.5,
+      "win_group_prob": 5.7
+    },
+    "COD": {
+      "fifa_code": "COD",
+      "name_cn": "刚果民主共和国",
+      "group": "K",
+      "avg_points": 2.83,
+      "avg_gf": 3.18,
+      "avg_ga": 5.29,
+      "advance_prob": 25.0,
+      "win_group_prob": 7.7
+    },
+    "ENG": {
+      "fifa_code": "ENG",
+      "name_cn": "英格兰",
+      "group": "L",
+      "avg_points": 5.16,
+      "avg_gf": 4.87,
+      "avg_ga": 3.32,
+      "advance_prob": 69.1,
+      "win_group_prob": 39.9
+    },
+    "GHA": {
+      "fifa_code": "GHA",
+      "name_cn": "加纳",
+      "group": "L",
+      "avg_points": 3.16,
+      "avg_gf": 3.37,
+      "avg_ga": 4.81,
+      "advance_prob": 31.5,
+      "win_group_prob": 11.8
+    },
+    "PAN": {
+      "fifa_code": "PAN",
+      "name_cn": "巴拿马",
+      "group": "L",
+      "avg_points": 3.14,
+      "avg_gf": 3.32,
+      "avg_ga": 4.81,
+      "advance_prob": 32.2,
+      "win_group_prob": 11.6
+    },
+    "CRO": {
+      "fifa_code": "CRO",
+      "name_cn": "克罗地亚",
+      "group": "L",
+      "avg_points": 5.07,
+      "avg_gf": 4.77,
+      "avg_ga": 3.38,
+      "advance_prob": 67.2,
+      "win_group_prob": 36.7
+    }
+  }
+}

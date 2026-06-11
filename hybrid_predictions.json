@@ -1,0 +1,1014 @@
+{
+  "methodology": "Klement(40% GDP+人口) + Claude(60% FIFA+身价+洲联)",
+  "note": "已删除所有叙事偏见（最后一舞等），仅保留可验证伤病/状态调整",
+  "predictions": [
+    {
+      "date": "2026-06-11",
+      "group": "A",
+      "home": "墨西哥",
+      "away": "南非",
+      "score": "2-1",
+      "result": "主胜",
+      "confidence": 9.9,
+      "probs": {
+        "home_win": 50.2,
+        "draw": 24.1,
+        "away_win": 25.7
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "group": "A",
+      "home": "韩国",
+      "away": "捷克",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 9.4,
+      "probs": {
+        "home_win": 36.7,
+        "draw": 26.8,
+        "away_win": 36.5
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "group": "A",
+      "home": "捷克",
+      "away": "南非",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.0,
+      "probs": {
+        "home_win": 45.8,
+        "draw": 25.7,
+        "away_win": 28.5
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "group": "A",
+      "home": "墨西哥",
+      "away": "韩国",
+      "score": "2-1",
+      "result": "主胜",
+      "confidence": 8.5,
+      "probs": {
+        "home_win": 40.8,
+        "draw": 25.5,
+        "away_win": 33.7
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "A",
+      "home": "捷克",
+      "away": "墨西哥",
+      "score": "1-2",
+      "result": "客胜",
+      "confidence": 9.4,
+      "probs": {
+        "home_win": 33.1,
+        "draw": 25.3,
+        "away_win": 41.7
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "A",
+      "home": "南非",
+      "away": "韩国",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.1,
+      "probs": {
+        "home_win": 28.8,
+        "draw": 26.0,
+        "away_win": 45.2
+      }
+    },
+    {
+      "date": "2026-06-12",
+      "group": "B",
+      "home": "加拿大",
+      "away": "波黑",
+      "score": "2-1",
+      "result": "主胜",
+      "confidence": 10.5,
+      "probs": {
+        "home_win": 52.5,
+        "draw": 22.9,
+        "away_win": 24.5
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "group": "B",
+      "home": "卡塔尔",
+      "away": "瑞士",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.9,
+      "probs": {
+        "home_win": 23.1,
+        "draw": 22.7,
+        "away_win": 54.3
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "group": "B",
+      "home": "瑞士",
+      "away": "波黑",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.4,
+      "probs": {
+        "home_win": 50.3,
+        "draw": 24.9,
+        "away_win": 24.7
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "group": "B",
+      "home": "加拿大",
+      "away": "卡塔尔",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 9.6,
+      "probs": {
+        "home_win": 55.7,
+        "draw": 22.3,
+        "away_win": 22.0
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "B",
+      "home": "瑞士",
+      "away": "加拿大",
+      "score": "1-2",
+      "result": "客胜",
+      "confidence": 9.6,
+      "probs": {
+        "home_win": 35.6,
+        "draw": 25.2,
+        "away_win": 39.2
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "B",
+      "home": "波黑",
+      "away": "卡塔尔",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 9.8,
+      "probs": {
+        "home_win": 39.3,
+        "draw": 26.2,
+        "away_win": 34.5
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "group": "C",
+      "home": "巴西",
+      "away": "摩洛哥",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.2,
+      "probs": {
+        "home_win": 42.6,
+        "draw": 26.6,
+        "away_win": 30.9
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "group": "C",
+      "home": "海地",
+      "away": "苏格兰",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.7,
+      "probs": {
+        "home_win": 19.4,
+        "draw": 21.6,
+        "away_win": 59.0
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "group": "C",
+      "home": "苏格兰",
+      "away": "摩洛哥",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.1,
+      "probs": {
+        "home_win": 35.9,
+        "draw": 25.0,
+        "away_win": 39.1
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "group": "C",
+      "home": "巴西",
+      "away": "海地",
+      "score": "2-0",
+      "result": "主胜",
+      "confidence": 11.9,
+      "probs": {
+        "home_win": 67.3,
+        "draw": 18.7,
+        "away_win": 14.0
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "C",
+      "home": "苏格兰",
+      "away": "巴西",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.4,
+      "probs": {
+        "home_win": 30.3,
+        "draw": 25.9,
+        "away_win": 43.9
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "C",
+      "home": "摩洛哥",
+      "away": "海地",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.5,
+      "probs": {
+        "home_win": 60.5,
+        "draw": 21.5,
+        "away_win": 17.9
+      }
+    },
+    {
+      "date": "2026-06-13",
+      "group": "D",
+      "home": "美国",
+      "away": "巴拉圭",
+      "score": "2-1",
+      "result": "主胜",
+      "confidence": 10.1,
+      "probs": {
+        "home_win": 53.5,
+        "draw": 23.6,
+        "away_win": 22.9
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "group": "D",
+      "home": "澳大利亚",
+      "away": "土耳其",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 9.4,
+      "probs": {
+        "home_win": 36.0,
+        "draw": 25.8,
+        "away_win": 38.2
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "group": "D",
+      "home": "土耳其",
+      "away": "巴拉圭",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.2,
+      "probs": {
+        "home_win": 50.7,
+        "draw": 24.0,
+        "away_win": 25.3
+      }
+    },
+    {
+      "date": "2026-06-19",
+      "group": "D",
+      "home": "美国",
+      "away": "澳大利亚",
+      "score": "2-1",
+      "result": "主胜",
+      "confidence": 9.2,
+      "probs": {
+        "home_win": 42.2,
+        "draw": 25.6,
+        "away_win": 32.2
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "group": "D",
+      "home": "土耳其",
+      "away": "美国",
+      "score": "1-2",
+      "result": "客胜",
+      "confidence": 9.7,
+      "probs": {
+        "home_win": 34.4,
+        "draw": 24.8,
+        "away_win": 40.8
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "group": "D",
+      "home": "巴拉圭",
+      "away": "澳大利亚",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.6,
+      "probs": {
+        "home_win": 28.0,
+        "draw": 25.4,
+        "away_win": 46.6
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "group": "E",
+      "home": "德国",
+      "away": "库拉索",
+      "score": "3-0",
+      "result": "主胜",
+      "confidence": 12.8,
+      "probs": {
+        "home_win": 86.6,
+        "draw": 9.0,
+        "away_win": 4.4
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "group": "E",
+      "home": "科特迪瓦",
+      "away": "厄瓜多尔",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.6,
+      "probs": {
+        "home_win": 27.5,
+        "draw": 25.5,
+        "away_win": 47.1
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "group": "E",
+      "home": "德国",
+      "away": "科特迪瓦",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.3,
+      "probs": {
+        "home_win": 55.7,
+        "draw": 24.0,
+        "away_win": 20.4
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "group": "E",
+      "home": "厄瓜多尔",
+      "away": "库拉索",
+      "score": "2-0",
+      "result": "主胜",
+      "confidence": 12.7,
+      "probs": {
+        "home_win": 81.1,
+        "draw": 12.3,
+        "away_win": 6.6
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "group": "E",
+      "home": "厄瓜多尔",
+      "away": "德国",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.7,
+      "probs": {
+        "home_win": 29.1,
+        "draw": 24.6,
+        "away_win": 46.3
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "group": "E",
+      "home": "库拉索",
+      "away": "科特迪瓦",
+      "score": "0-2",
+      "result": "客胜",
+      "confidence": 12.7,
+      "probs": {
+        "home_win": 10.2,
+        "draw": 16.2,
+        "away_win": 73.7
+      }
+    },
+    {
+      "date": "2026-06-14",
+      "group": "F",
+      "home": "荷兰",
+      "away": "日本",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 9.2,
+      "probs": {
+        "home_win": 41.2,
+        "draw": 25.9,
+        "away_win": 32.9
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "group": "F",
+      "home": "瑞典",
+      "away": "突尼斯",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.4,
+      "probs": {
+        "home_win": 50.9,
+        "draw": 23.6,
+        "away_win": 25.6
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "group": "F",
+      "home": "荷兰",
+      "away": "瑞典",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.2,
+      "probs": {
+        "home_win": 44.1,
+        "draw": 26.1,
+        "away_win": 29.8
+      }
+    },
+    {
+      "date": "2026-06-20",
+      "group": "F",
+      "home": "突尼斯",
+      "away": "日本",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.5,
+      "probs": {
+        "home_win": 22.7,
+        "draw": 24.4,
+        "away_win": 52.9
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "group": "F",
+      "home": "日本",
+      "away": "瑞典",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.0,
+      "probs": {
+        "home_win": 39.4,
+        "draw": 25.9,
+        "away_win": 34.7
+      }
+    },
+    {
+      "date": "2026-06-25",
+      "group": "F",
+      "home": "突尼斯",
+      "away": "荷兰",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.2,
+      "probs": {
+        "home_win": 18.9,
+        "draw": 21.8,
+        "away_win": 59.3
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "group": "G",
+      "home": "比利时",
+      "away": "埃及",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.4,
+      "probs": {
+        "home_win": 53.5,
+        "draw": 23.5,
+        "away_win": 23.0
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "group": "G",
+      "home": "伊朗",
+      "away": "新西兰",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.7,
+      "probs": {
+        "home_win": 56.0,
+        "draw": 23.2,
+        "away_win": 20.8
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "group": "G",
+      "home": "比利时",
+      "away": "伊朗",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.5,
+      "probs": {
+        "home_win": 48.7,
+        "draw": 24.5,
+        "away_win": 26.8
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "group": "G",
+      "home": "新西兰",
+      "away": "埃及",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.5,
+      "probs": {
+        "home_win": 24.5,
+        "draw": 24.5,
+        "away_win": 51.0
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "group": "G",
+      "home": "埃及",
+      "away": "伊朗",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 9.8,
+      "probs": {
+        "home_win": 31.4,
+        "draw": 25.5,
+        "away_win": 43.1
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "group": "G",
+      "home": "新西兰",
+      "away": "比利时",
+      "score": "0-2",
+      "result": "客胜",
+      "confidence": 12.3,
+      "probs": {
+        "home_win": 13.0,
+        "draw": 19.1,
+        "away_win": 67.8
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "group": "H",
+      "home": "西班牙",
+      "away": "佛得角",
+      "score": "3-0",
+      "result": "主胜",
+      "confidence": 12.8,
+      "probs": {
+        "home_win": 86.6,
+        "draw": 9.2,
+        "away_win": 4.2
+      }
+    },
+    {
+      "date": "2026-06-15",
+      "group": "H",
+      "home": "沙特阿拉伯",
+      "away": "乌拉圭",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.2,
+      "probs": {
+        "home_win": 33.1,
+        "draw": 26.0,
+        "away_win": 40.9
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "group": "H",
+      "home": "西班牙",
+      "away": "沙特阿拉伯",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.8,
+      "probs": {
+        "home_win": 50.0,
+        "draw": 25.1,
+        "away_win": 24.8
+      }
+    },
+    {
+      "date": "2026-06-21",
+      "group": "H",
+      "home": "乌拉圭",
+      "away": "佛得角",
+      "score": "2-0",
+      "result": "主胜",
+      "confidence": 13.0,
+      "probs": {
+        "home_win": 81.0,
+        "draw": 12.6,
+        "away_win": 6.3
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "group": "H",
+      "home": "乌拉圭",
+      "away": "西班牙",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.9,
+      "probs": {
+        "home_win": 27.3,
+        "draw": 26.1,
+        "away_win": 46.6
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "group": "H",
+      "home": "佛得角",
+      "away": "沙特阿拉伯",
+      "score": "0-2",
+      "result": "客胜",
+      "confidence": 12.8,
+      "probs": {
+        "home_win": 7.7,
+        "draw": 14.8,
+        "away_win": 77.6
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "group": "I",
+      "home": "法国",
+      "away": "塞内加尔",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.6,
+      "probs": {
+        "home_win": 54.5,
+        "draw": 22.3,
+        "away_win": 23.2
+      }
+    },
+    {
+      "date": "2026-06-16",
+      "group": "I",
+      "home": "伊拉克",
+      "away": "挪威",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.1,
+      "probs": {
+        "home_win": 20.6,
+        "draw": 23.1,
+        "away_win": 56.2
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "group": "I",
+      "home": "法国",
+      "away": "伊拉克",
+      "score": "2-0",
+      "result": "主胜",
+      "confidence": 11.7,
+      "probs": {
+        "home_win": 65.1,
+        "draw": 20.4,
+        "away_win": 14.5
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "group": "I",
+      "home": "挪威",
+      "away": "塞内加尔",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.9,
+      "probs": {
+        "home_win": 44.4,
+        "draw": 25.2,
+        "away_win": 30.4
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "group": "I",
+      "home": "挪威",
+      "away": "法国",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.6,
+      "probs": {
+        "home_win": 29.4,
+        "draw": 25.2,
+        "away_win": 45.4
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "group": "I",
+      "home": "塞内加尔",
+      "away": "伊拉克",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.4,
+      "probs": {
+        "home_win": 47.3,
+        "draw": 25.8,
+        "away_win": 27.0
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "group": "J",
+      "home": "阿根廷",
+      "away": "阿尔及利亚",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.5,
+      "probs": {
+        "home_win": 48.4,
+        "draw": 24.8,
+        "away_win": 26.8
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "group": "J",
+      "home": "奥地利",
+      "away": "约旦",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.6,
+      "probs": {
+        "home_win": 61.8,
+        "draw": 20.9,
+        "away_win": 17.4
+      }
+    },
+    {
+      "date": "2026-06-22",
+      "group": "J",
+      "home": "阿根廷",
+      "away": "奥地利",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 10.5,
+      "probs": {
+        "home_win": 40.6,
+        "draw": 25.7,
+        "away_win": 33.7
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "group": "J",
+      "home": "约旦",
+      "away": "阿尔及利亚",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.8,
+      "probs": {
+        "home_win": 24.7,
+        "draw": 24.1,
+        "away_win": 51.2
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "group": "J",
+      "home": "约旦",
+      "away": "阿根廷",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.1,
+      "probs": {
+        "home_win": 16.7,
+        "draw": 20.5,
+        "away_win": 62.8
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "group": "J",
+      "home": "阿尔及利亚",
+      "away": "奥地利",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.8,
+      "probs": {
+        "home_win": 29.2,
+        "draw": 24.9,
+        "away_win": 46.0
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "group": "K",
+      "home": "葡萄牙",
+      "away": "刚果民主共和国",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.2,
+      "probs": {
+        "home_win": 65.7,
+        "draw": 20.5,
+        "away_win": 13.8
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "group": "K",
+      "home": "乌兹别克斯坦",
+      "away": "哥伦比亚",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.5,
+      "probs": {
+        "home_win": 20.4,
+        "draw": 22.6,
+        "away_win": 57.0
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "group": "K",
+      "home": "葡萄牙",
+      "away": "乌兹别克斯坦",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.7,
+      "probs": {
+        "home_win": 59.8,
+        "draw": 22.2,
+        "away_win": 18.0
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "K",
+      "home": "哥伦比亚",
+      "away": "刚果民主共和国",
+      "score": "2-0",
+      "result": "主胜",
+      "confidence": 11.6,
+      "probs": {
+        "home_win": 65.2,
+        "draw": 20.1,
+        "away_win": 14.7
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "group": "K",
+      "home": "哥伦比亚",
+      "away": "葡萄牙",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.1,
+      "probs": {
+        "home_win": 35.7,
+        "draw": 25.6,
+        "away_win": 38.7
+      }
+    },
+    {
+      "date": "2026-06-28",
+      "group": "K",
+      "home": "刚果民主共和国",
+      "away": "乌兹别克斯坦",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.3,
+      "probs": {
+        "home_win": 30.2,
+        "draw": 25.5,
+        "away_win": 44.3
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "group": "L",
+      "home": "英格兰",
+      "away": "克罗地亚",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 9.5,
+      "probs": {
+        "home_win": 42.3,
+        "draw": 26.1,
+        "away_win": 31.6
+      }
+    },
+    {
+      "date": "2026-06-18",
+      "group": "L",
+      "home": "加纳",
+      "away": "巴拿马",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 9.4,
+      "probs": {
+        "home_win": 32.3,
+        "draw": 26.1,
+        "away_win": 41.6
+      }
+    },
+    {
+      "date": "2026-06-23",
+      "group": "L",
+      "home": "英格兰",
+      "away": "加纳",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 12.2,
+      "probs": {
+        "home_win": 59.5,
+        "draw": 22.5,
+        "away_win": 17.9
+      }
+    },
+    {
+      "date": "2026-06-24",
+      "group": "L",
+      "home": "巴拿马",
+      "away": "克罗地亚",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 10.8,
+      "probs": {
+        "home_win": 26.3,
+        "draw": 24.5,
+        "away_win": 49.1
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "group": "L",
+      "home": "巴拿马",
+      "away": "英格兰",
+      "score": "0-1",
+      "result": "客胜",
+      "confidence": 11.4,
+      "probs": {
+        "home_win": 20.4,
+        "draw": 23.8,
+        "away_win": 55.9
+      }
+    },
+    {
+      "date": "2026-06-27",
+      "group": "L",
+      "home": "克罗地亚",
+      "away": "加纳",
+      "score": "1-0",
+      "result": "主胜",
+      "confidence": 11.5,
+      "probs": {
+        "home_win": 54.0,
+        "draw": 23.2,
+        "away_win": 22.8
+      }
+    }
+  ]
+}

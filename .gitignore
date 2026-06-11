@@ -5,3 +5,7 @@ feishu_config.json
 __pycache__/
 *.pyc
 .venv/
+
+# 本地临时文件
+skills-lock.json
+.agents/

@@ -1,0 +1,580 @@
+{
+  "matches": [
+    {
+      "group": "A",
+      "date": "2026-06-11",
+      "home_team": "MEX",
+      "away_team": "RSA",
+      "venue": "墨西哥城",
+      "stage": "group"
+    },
+    {
+      "group": "A",
+      "date": "2026-06-12",
+      "home_team": "KOR",
+      "away_team": "CZE",
+      "venue": "瓜达拉哈拉",
+      "stage": "group"
+    },
+    {
+      "group": "A",
+      "date": "2026-06-18",
+      "home_team": "CZE",
+      "away_team": "RSA",
+      "venue": "亚特兰大",
+      "stage": "group"
+    },
+    {
+      "group": "A",
+      "date": "2026-06-18",
+      "home_team": "MEX",
+      "away_team": "KOR",
+      "venue": "瓜达拉哈拉",
+      "stage": "group"
+    },
+    {
+      "group": "A",
+      "date": "2026-06-24",
+      "home_team": "CZE",
+      "away_team": "MEX",
+      "venue": "墨西哥城",
+      "stage": "group"
+    },
+    {
+      "group": "A",
+      "date": "2026-06-24",
+      "home_team": "RSA",
+      "away_team": "KOR",
+      "venue": "蒙特雷",
+      "stage": "group"
+    },
+    {
+      "group": "B",
+      "date": "2026-06-12",
+      "home_team": "CAN",
+      "away_team": "BIH",
+      "venue": "多伦多",
+      "stage": "group"
+    },
+    {
+      "group": "B",
+      "date": "2026-06-13",
+      "home_team": "QAT",
+      "away_team": "SUI",
+      "venue": "旧金山",
+      "stage": "group"
+    },
+    {
+      "group": "B",
+      "date": "2026-06-18",
+      "home_team": "SUI",
+      "away_team": "BIH",
+      "venue": "洛杉矶",
+      "stage": "group"
+    },
+    {
+      "group": "B",
+      "date": "2026-06-18",
+      "home_team": "CAN",
+      "away_team": "QAT",
+      "venue": "温哥华",
+      "stage": "group"
+    },
+    {
+      "group": "B",
+      "date": "2026-06-24",
+      "home_team": "SUI",
+      "away_team": "CAN",
+      "venue": "温哥华",
+      "stage": "group"
+    },
+    {
+      "group": "B",
+      "date": "2026-06-24",
+      "home_team": "BIH",
+      "away_team": "QAT",
+      "venue": "西雅图",
+      "stage": "group"
+    },
+    {
+      "group": "C",
+      "date": "2026-06-13",
+      "home_team": "BRA",
+      "away_team": "MAR",
+      "venue": "纽约/新泽西",
+      "stage": "group"
+    },
+    {
+      "group": "C",
+      "date": "2026-06-14",
+      "home_team": "HAI",
+      "away_team": "SCO",
+      "venue": "波士顿",
+      "stage": "group"
+    },
+    {
+      "group": "C",
+      "date": "2026-06-19",
+      "home_team": "SCO",
+      "away_team": "MAR",
+      "venue": "波士顿",
+      "stage": "group"
+    },
+    {
+      "group": "C",
+      "date": "2026-06-20",
+      "home_team": "BRA",
+      "away_team": "HAI",
+      "venue": "费城",
+      "stage": "group"
+    },
+    {
+      "group": "C",
+      "date": "2026-06-24",
+      "home_team": "SCO",
+      "away_team": "BRA",
+      "venue": "迈阿密",
+      "stage": "group"
+    },
+    {
+      "group": "C",
+      "date": "2026-06-24",
+      "home_team": "MAR",
+      "away_team": "HAI",
+      "venue": "亚特兰大",
+      "stage": "group"
+    },
+    {
+      "group": "D",
+      "date": "2026-06-13",
+      "home_team": "USA",
+      "away_team": "PAR",
+      "venue": "洛杉矶",
+      "stage": "group"
+    },
+    {
+      "group": "D",
+      "date": "2026-06-14",
+      "home_team": "AUS",
+      "away_team": "TUR",
+      "venue": "温哥华",
+      "stage": "group"
+    },
+    {
+      "group": "D",
+      "date": "2026-06-19",
+      "home_team": "TUR",
+      "away_team": "PAR",
+      "venue": "旧金山",
+      "stage": "group"
+    },
+    {
+      "group": "D",
+      "date": "2026-06-19",
+      "home_team": "USA",
+      "away_team": "AUS",
+      "venue": "西雅图",
+      "stage": "group"
+    },
+    {
+      "group": "D",
+      "date": "2026-06-25",
+      "home_team": "TUR",
+      "away_team": "USA",
+      "venue": "洛杉矶",
+      "stage": "group"
+    },
+    {
+      "group": "D",
+      "date": "2026-06-25",
+      "home_team": "PAR",
+      "away_team": "AUS",
+      "venue": "旧金山",
+      "stage": "group"
+    },
+    {
+      "group": "E",
+      "date": "2026-06-14",
+      "home_team": "GER",
+      "away_team": "CUW",
+      "venue": "休斯顿",
+      "stage": "group"
+    },
+    {
+      "group": "E",
+      "date": "2026-06-15",
+      "home_team": "CIV",
+      "away_team": "ECU",
+      "venue": "费城",
+      "stage": "group"
+    },
+    {
+      "group": "E",
+      "date": "2026-06-20",
+      "home_team": "GER",
+      "away_team": "CIV",
+      "venue": "多伦多",
+      "stage": "group"
+    },
+    {
+      "group": "E",
+      "date": "2026-06-21",
+      "home_team": "ECU",
+      "away_team": "CUW",
+      "venue": "堪萨斯城",
+      "stage": "group"
+    },
+    {
+      "group": "E",
+      "date": "2026-06-25",
+      "home_team": "ECU",
+      "away_team": "GER",
+      "venue": "纽约/新泽西",
+      "stage": "group"
+    },
+    {
+      "group": "E",
+      "date": "2026-06-25",
+      "home_team": "CUW",
+      "away_team": "CIV",
+      "venue": "费城",
+      "stage": "group"
+    },
+    {
+      "group": "F",
+      "date": "2026-06-14",
+      "home_team": "NED",
+      "away_team": "JPN",
+      "venue": "达拉斯",
+      "stage": "group"
+    },
+    {
+      "group": "F",
+      "date": "2026-06-15",
+      "home_team": "SWE",
+      "away_team": "TUN",
+      "venue": "蒙特雷",
+      "stage": "group"
+    },
+    {
+      "group": "F",
+      "date": "2026-06-20",
+      "home_team": "NED",
+      "away_team": "SWE",
+      "venue": "休斯顿",
+      "stage": "group"
+    },
+    {
+      "group": "F",
+      "date": "2026-06-20",
+      "home_team": "TUN",
+      "away_team": "JPN",
+      "venue": "蒙特雷",
+      "stage": "group"
+    },
+    {
+      "group": "F",
+      "date": "2026-06-25",
+      "home_team": "JPN",
+      "away_team": "SWE",
+      "venue": "达拉斯",
+      "stage": "group"
+    },
+    {
+      "group": "F",
+      "date": "2026-06-25",
+      "home_team": "TUN",
+      "away_team": "NED",
+      "venue": "堪萨斯城",
+      "stage": "group"
+    },
+    {
+      "group": "G",
+      "date": "2026-06-15",
+      "home_team": "BEL",
+      "away_team": "EGY",
+      "venue": "西雅图",
+      "stage": "group"
+    },
+    {
+      "group": "G",
+      "date": "2026-06-16",
+      "home_team": "IRN",
+      "away_team": "NZL",
+      "venue": "洛杉矶",
+      "stage": "group"
+    },
+    {
+      "group": "G",
+      "date": "2026-06-21",
+      "home_team": "BEL",
+      "away_team": "IRN",
+      "venue": "洛杉矶",
+      "stage": "group"
+    },
+    {
+      "group": "G",
+      "date": "2026-06-22",
+      "home_team": "NZL",
+      "away_team": "EGY",
+      "venue": "温哥华",
+      "stage": "group"
+    },
+    {
+      "group": "G",
+      "date": "2026-06-27",
+      "home_team": "EGY",
+      "away_team": "IRN",
+      "venue": "西雅图",
+      "stage": "group"
+    },
+    {
+      "group": "G",
+      "date": "2026-06-27",
+      "home_team": "NZL",
+      "away_team": "BEL",
+      "venue": "温哥华",
+      "stage": "group"
+    },
+    {
+      "group": "H",
+      "date": "2026-06-15",
+      "home_team": "ESP",
+      "away_team": "CPV",
+      "venue": "亚特兰大",
+      "stage": "group"
+    },
+    {
+      "group": "H",
+      "date": "2026-06-15",
+      "home_team": "KSA",
+      "away_team": "URU",
+      "venue": "迈阿密",
+      "stage": "group"
+    },
+    {
+      "group": "H",
+      "date": "2026-06-21",
+      "home_team": "ESP",
+      "away_team": "KSA",
+      "venue": "亚特兰大",
+      "stage": "group"
+    },
+    {
+      "group": "H",
+      "date": "2026-06-21",
+      "home_team": "URU",
+      "away_team": "CPV",
+      "venue": "迈阿密",
+      "stage": "group"
+    },
+    {
+      "group": "H",
+      "date": "2026-06-26",
+      "home_team": "URU",
+      "away_team": "ESP",
+      "venue": "瓜达拉哈拉",
+      "stage": "group"
+    },
+    {
+      "group": "H",
+      "date": "2026-06-26",
+      "home_team": "CPV",
+      "away_team": "KSA",
+      "venue": "休斯顿",
+      "stage": "group"
+    },
+    {
+      "group": "I",
+      "date": "2026-06-16",
+      "home_team": "FRA",
+      "away_team": "SEN",
+      "venue": "纽约/新泽西",
+      "stage": "group"
+    },
+    {
+      "group": "I",
+      "date": "2026-06-16",
+      "home_team": "IRQ",
+      "away_team": "NOR",
+      "venue": "波士顿",
+      "stage": "group"
+    },
+    {
+      "group": "I",
+      "date": "2026-06-22",
+      "home_team": "FRA",
+      "away_team": "IRQ",
+      "venue": "费城",
+      "stage": "group"
+    },
+    {
+      "group": "I",
+      "date": "2026-06-23",
+      "home_team": "NOR",
+      "away_team": "SEN",
+      "venue": "纽约/新泽西",
+      "stage": "group"
+    },
+    {
+      "group": "I",
+      "date": "2026-06-26",
+      "home_team": "NOR",
+      "away_team": "FRA",
+      "venue": "波士顿",
+      "stage": "group"
+    },
+    {
+      "group": "I",
+      "date": "2026-06-26",
+      "home_team": "SEN",
+      "away_team": "IRQ",
+      "venue": "多伦多",
+      "stage": "group"
+    },
+    {
+      "group": "J",
+      "date": "2026-06-17",
+      "home_team": "ARG",
+      "away_team": "ALG",
+      "venue": "堪萨斯城",
+      "stage": "group"
+    },
+    {
+      "group": "J",
+      "date": "2026-06-17",
+      "home_team": "AUT",
+      "away_team": "JOR",
+      "venue": "旧金山",
+      "stage": "group"
+    },
+    {
+      "group": "J",
+      "date": "2026-06-22",
+      "home_team": "ARG",
+      "away_team": "AUT",
+      "venue": "达拉斯",
+      "stage": "group"
+    },
+    {
+      "group": "J",
+      "date": "2026-06-23",
+      "home_team": "JOR",
+      "away_team": "ALG",
+      "venue": "旧金山",
+      "stage": "group"
+    },
+    {
+      "group": "J",
+      "date": "2026-06-28",
+      "home_team": "JOR",
+      "away_team": "ARG",
+      "venue": "达拉斯",
+      "stage": "group"
+    },
+    {
+      "group": "J",
+      "date": "2026-06-28",
+      "home_team": "ALG",
+      "away_team": "AUT",
+      "venue": "堪萨斯城",
+      "stage": "group"
+    },
+    {
+      "group": "K",
+      "date": "2026-06-17",
+      "home_team": "POR",
+      "away_team": "COD",
+      "venue": "休斯顿",
+      "stage": "group"
+    },
+    {
+      "group": "K",
+      "date": "2026-06-18",
+      "home_team": "UZB",
+      "away_team": "COL",
+      "venue": "墨西哥城",
+      "stage": "group"
+    },
+    {
+      "group": "K",
+      "date": "2026-06-23",
+      "home_team": "POR",
+      "away_team": "UZB",
+      "venue": "休斯顿",
+      "stage": "group"
+    },
+    {
+      "group": "K",
+      "date": "2026-06-24",
+      "home_team": "COL",
+      "away_team": "COD",
+      "venue": "瓜达拉哈拉",
+      "stage": "group"
+    },
+    {
+      "group": "K",
+      "date": "2026-06-28",
+      "home_team": "COL",
+      "away_team": "POR",
+      "venue": "迈阿密",
+      "stage": "group"
+    },
+    {
+      "group": "K",
+      "date": "2026-06-28",
+      "home_team": "COD",
+      "away_team": "UZB",
+      "venue": "亚特兰大",
+      "stage": "group"
+    },
+    {
+      "group": "L",
+      "date": "2026-06-17",
+      "home_team": "ENG",
+      "away_team": "CRO",
+      "venue": "达拉斯",
+      "stage": "group"
+    },
+    {
+      "group": "L",
+      "date": "2026-06-18",
+      "home_team": "GHA",
+      "away_team": "PAN",
+      "venue": "多伦多",
+      "stage": "group"
+    },
+    {
+      "group": "L",
+      "date": "2026-06-23",
+      "home_team": "ENG",
+      "away_team": "GHA",
+      "venue": "波士顿",
+      "stage": "group"
+    },
+    {
+      "group": "L",
+      "date": "2026-06-24",
+      "home_team": "PAN",
+      "away_team": "CRO",
+      "venue": "多伦多",
+      "stage": "group"
+    },
+    {
+      "group": "L",
+      "date": "2026-06-27",
+      "home_team": "PAN",
+      "away_team": "ENG",
+      "venue": "纽约/新泽西",
+      "stage": "group"
+    },
+    {
+      "group": "L",
+      "date": "2026-06-27",
+      "home_team": "CRO",
+      "away_team": "GHA",
+      "venue": "费城",
+      "stage": "group"
+    }
+  ]
+}

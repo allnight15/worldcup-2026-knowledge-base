@@ -1,0 +1,74 @@
+{
+  "ratings": [
+    {
+      "fifa_code": "FRA",
+      "name_cn": "法国",
+      "ai_score": 9.5
+    },
+    {
+      "fifa_code": "ARG",
+      "name_cn": "阿根廷",
+      "ai_score": 9.3
+    },
+    {
+      "fifa_code": "ESP",
+      "name_cn": "西班牙",
+      "ai_score": 9.2
+    },
+    {
+      "fifa_code": "ENG",
+      "name_cn": "英格兰",
+      "ai_score": 9.0
+    },
+    {
+      "fifa_code": "BRA",
+      "name_cn": "巴西",
+      "ai_score": 8.8
+    },
+    {
+      "fifa_code": "POR",
+      "name_cn": "葡萄牙",
+      "ai_score": 8.7
+    },
+    {
+      "fifa_code": "GER",
+      "name_cn": "德国",
+      "ai_score": 8.5
+    },
+    {
+      "fifa_code": "NED",
+      "name_cn": "荷兰",
+      "ai_score": 8.3
+    },
+    {
+      "fifa_code": "MAR",
+      "name_cn": "摩洛哥",
+      "ai_score": 8.0
+    },
+    {
+      "fifa_code": "NOR",
+      "name_cn": "挪威",
+      "ai_score": 7.8
+    },
+    {
+      "fifa_code": "TUR",
+      "name_cn": "土耳其",
+      "ai_score": 7.5
+    },
+    {
+      "fifa_code": "COL",
+      "name_cn": "哥伦比亚",
+      "ai_score": 7.5
+    },
+    {
+      "fifa_code": "JPN",
+      "name_cn": "日本",
+      "ai_score": 7.5
+    },
+    {
+      "fifa_code": "SEN",
+      "name_cn": "塞内加尔",
+      "ai_score": 7.3
+    }
+  ]
+}

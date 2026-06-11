@@ -1,0 +1,388 @@
+{
+  "teams": [
+    {
+      "fifa_code": "MEX",
+      "name_cn": "墨西哥",
+      "group": "A",
+      "fifa_rank": 14,
+      "market_value_eur": 168000000,
+      "confederation": "CONCACAF"
+    },
+    {
+      "fifa_code": "RSA",
+      "name_cn": "南非",
+      "group": "A",
+      "fifa_rank": 45,
+      "market_value_eur": 150000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "KOR",
+      "name_cn": "韩国",
+      "group": "A",
+      "fifa_rank": 23,
+      "market_value_eur": 320000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "CZE",
+      "name_cn": "捷克",
+      "group": "A",
+      "fifa_rank": 39,
+      "market_value_eur": 380000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "CAN",
+      "name_cn": "加拿大",
+      "group": "B",
+      "fifa_rank": 26,
+      "market_value_eur": 176000000,
+      "confederation": "CONCACAF"
+    },
+    {
+      "fifa_code": "BIH",
+      "name_cn": "波黑",
+      "group": "B",
+      "fifa_rank": 48,
+      "market_value_eur": 210000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "QAT",
+      "name_cn": "卡塔尔",
+      "group": "B",
+      "fifa_rank": 46,
+      "market_value_eur": 80000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "SUI",
+      "name_cn": "瑞士",
+      "group": "B",
+      "fifa_rank": 18,
+      "market_value_eur": 350000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "BRA",
+      "name_cn": "巴西",
+      "group": "C",
+      "fifa_rank": 6,
+      "market_value_eur": 912000000,
+      "confederation": "CONMEBOL"
+    },
+    {
+      "fifa_code": "MAR",
+      "name_cn": "摩洛哥",
+      "group": "C",
+      "fifa_rank": 7,
+      "market_value_eur": 450000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "HAI",
+      "name_cn": "海地",
+      "group": "C",
+      "fifa_rank": 47,
+      "market_value_eur": 40000000,
+      "confederation": "CONCACAF"
+    },
+    {
+      "fifa_code": "SCO",
+      "name_cn": "苏格兰",
+      "group": "C",
+      "fifa_rank": 44,
+      "market_value_eur": 280000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "USA",
+      "name_cn": "美国",
+      "group": "D",
+      "fifa_rank": 15,
+      "market_value_eur": 378000000,
+      "confederation": "CONCACAF"
+    },
+    {
+      "fifa_code": "PAR",
+      "name_cn": "巴拉圭",
+      "group": "D",
+      "fifa_rank": 40,
+      "market_value_eur": 210000000,
+      "confederation": "CONMEBOL"
+    },
+    {
+      "fifa_code": "AUS",
+      "name_cn": "澳大利亚",
+      "group": "D",
+      "fifa_rank": 24,
+      "market_value_eur": 200000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "TUR",
+      "name_cn": "土耳其",
+      "group": "D",
+      "fifa_rank": 20,
+      "market_value_eur": 380000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "GER",
+      "name_cn": "德国",
+      "group": "E",
+      "fifa_rank": 10,
+      "market_value_eur": 998000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "CUW",
+      "name_cn": "库拉索",
+      "group": "E",
+      "fifa_rank": 83,
+      "market_value_eur": 20000000,
+      "confederation": "CONCACAF"
+    },
+    {
+      "fifa_code": "CIV",
+      "name_cn": "科特迪瓦",
+      "group": "E",
+      "fifa_rank": 33,
+      "market_value_eur": 350000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "ECU",
+      "name_cn": "厄瓜多尔",
+      "group": "E",
+      "fifa_rank": 22,
+      "market_value_eur": 280000000,
+      "confederation": "CONMEBOL"
+    },
+    {
+      "fifa_code": "NED",
+      "name_cn": "荷兰",
+      "group": "F",
+      "fifa_rank": 8,
+      "market_value_eur": 837000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "JPN",
+      "name_cn": "日本",
+      "group": "F",
+      "fifa_rank": 17,
+      "market_value_eur": 320000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "SWE",
+      "name_cn": "瑞典",
+      "group": "F",
+      "fifa_rank": 38,
+      "market_value_eur": 300000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "TUN",
+      "name_cn": "突尼斯",
+      "group": "F",
+      "fifa_rank": 41,
+      "market_value_eur": 120000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "BEL",
+      "name_cn": "比利时",
+      "group": "G",
+      "fifa_rank": 9,
+      "market_value_eur": 543000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "EGY",
+      "name_cn": "埃及",
+      "group": "G",
+      "fifa_rank": 43,
+      "market_value_eur": 200000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "IRN",
+      "name_cn": "伊朗",
+      "group": "G",
+      "fifa_rank": 19,
+      "market_value_eur": 180000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "NZL",
+      "name_cn": "新西兰",
+      "group": "G",
+      "fifa_rank": 85,
+      "market_value_eur": 50000000,
+      "confederation": "OFC"
+    },
+    {
+      "fifa_code": "ESP",
+      "name_cn": "西班牙",
+      "group": "H",
+      "fifa_rank": 2,
+      "market_value_eur": 1260000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "CPV",
+      "name_cn": "佛得角",
+      "group": "H",
+      "fifa_rank": 83,
+      "market_value_eur": 30000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "KSA",
+      "name_cn": "沙特阿拉伯",
+      "group": "H",
+      "fifa_rank": 42,
+      "market_value_eur": 90000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "URU",
+      "name_cn": "乌拉圭",
+      "group": "H",
+      "fifa_rank": 16,
+      "market_value_eur": 450000000,
+      "confederation": "CONMEBOL"
+    },
+    {
+      "fifa_code": "FRA",
+      "name_cn": "法国",
+      "group": "I",
+      "fifa_rank": 3,
+      "market_value_eur": 1530000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "SEN",
+      "name_cn": "塞内加尔",
+      "group": "I",
+      "fifa_rank": 13,
+      "market_value_eur": 400000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "IRQ",
+      "name_cn": "伊拉克",
+      "group": "I",
+      "fifa_rank": 70,
+      "market_value_eur": 50000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "NOR",
+      "name_cn": "挪威",
+      "group": "I",
+      "fifa_rank": 31,
+      "market_value_eur": 601000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "ARG",
+      "name_cn": "阿根廷",
+      "group": "J",
+      "fifa_rank": 1,
+      "market_value_eur": 818000000,
+      "confederation": "CONMEBOL"
+    },
+    {
+      "fifa_code": "ALG",
+      "name_cn": "阿尔及利亚",
+      "group": "J",
+      "fifa_rank": 25,
+      "market_value_eur": 250000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "AUT",
+      "name_cn": "奥地利",
+      "group": "J",
+      "fifa_rank": 21,
+      "market_value_eur": 420000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "JOR",
+      "name_cn": "约旦",
+      "group": "J",
+      "fifa_rank": 49,
+      "market_value_eur": 30000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "POR",
+      "name_cn": "葡萄牙",
+      "group": "K",
+      "fifa_rank": 5,
+      "market_value_eur": 1020000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "COD",
+      "name_cn": "刚果民主共和国",
+      "group": "K",
+      "fifa_rank": 60,
+      "market_value_eur": 120000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "UZB",
+      "name_cn": "乌兹别克斯坦",
+      "group": "K",
+      "fifa_rank": 50,
+      "market_value_eur": 50000000,
+      "confederation": "AFC"
+    },
+    {
+      "fifa_code": "COL",
+      "name_cn": "哥伦比亚",
+      "group": "K",
+      "fifa_rank": 12,
+      "market_value_eur": 380000000,
+      "confederation": "CONMEBOL"
+    },
+    {
+      "fifa_code": "ENG",
+      "name_cn": "英格兰",
+      "group": "L",
+      "fifa_rank": 4,
+      "market_value_eur": 1310000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "CRO",
+      "name_cn": "克罗地亚",
+      "group": "L",
+      "fifa_rank": 11,
+      "market_value_eur": 360000000,
+      "confederation": "UEFA"
+    },
+    {
+      "fifa_code": "GHA",
+      "name_cn": "加纳",
+      "group": "L",
+      "fifa_rank": 50,
+      "market_value_eur": 200000000,
+      "confederation": "CAF"
+    },
+    {
+      "fifa_code": "PAN",
+      "name_cn": "巴拿马",
+      "group": "L",
+      "fifa_rank": 34,
+      "market_value_eur": 80000000,
+      "confederation": "CONCACAF"
+    }
+  ]
+}

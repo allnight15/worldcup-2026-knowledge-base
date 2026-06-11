@@ -1,0 +1,953 @@
+{
+  "methodology": {
+    "description": "数据驱动 + 人工校准的球队综合实力评分",
+    "dimensions": [
+      "rank_score (0-5): 基于FIFA排名的竞争力评分",
+      "value_score (0-3): 基于Transfermarkt身价的对数尺度评分",
+      "confed_score (1-2): 基于洲联历史竞争力的调整分",
+      "manual_adjustment (-0.5 to +0.5): 基于热身赛/伤病/阵容的人工校准"
+    ],
+    "biases_considered": [
+      "名气偏见: 通过数据基准分 + 多维度分解缓解",
+      "身价偏见: 身价分上限3分(总分的30%)",
+      "近期偏见: 手动调整不超过±0.5",
+      "主场偏见: 未给主办国单独加分",
+      "叙事偏见: 校准理由显式标注，可追溯审计"
+    ],
+    "limitations": [
+      "缺少球员级别数据",
+      "缺少历史对阵记录",
+      "伤病信息不完整",
+      "战术风格未纳入"
+    ],
+    "date": "2026-06-10"
+  },
+  "teams": [
+    {
+      "fifa_code": "ARG",
+      "name_cn": "阿根廷",
+      "group": "J",
+      "fifa_rank": 1,
+      "market_value_eur": 818000000,
+      "confederation": "CONMEBOL",
+      "scores": {
+        "overall": 8.5,
+        "breakdown": {
+          "rank_score": 4.0,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.5
+        }
+      },
+      "adjustment_reason": "卫冕冠军，FIFA第1，梅西最后一舞，阵容成熟",
+      "kb_ai_score": 9.3
+    },
+    {
+      "fifa_code": "ESP",
+      "name_cn": "西班牙",
+      "group": "H",
+      "fifa_rank": 2,
+      "market_value_eur": 1260000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 8.3,
+        "breakdown": {
+          "rank_score": 3.96,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.3
+        }
+      },
+      "adjustment_reason": "亚马尔€2亿身价，FIFA第2，欧洲杯冠军班底",
+      "kb_ai_score": 9.2
+    },
+    {
+      "fifa_code": "FRA",
+      "name_cn": "法国",
+      "group": "I",
+      "fifa_rank": 3,
+      "market_value_eur": 1530000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 8.2,
+        "breakdown": {
+          "rank_score": 3.93,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.3
+        }
+      },
+      "adjustment_reason": "身价最高€15.3亿，姆巴佩领衔，阵容深度惊人",
+      "kb_ai_score": 9.5
+    },
+    {
+      "fifa_code": "GER",
+      "name_cn": "德国",
+      "group": "E",
+      "fifa_rank": 10,
+      "market_value_eur": 998000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.9,
+        "breakdown": {
+          "rank_score": 3.68,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.2
+        }
+      },
+      "adjustment_reason": "热身赛9连胜，哈弗茨+萨内状态火热",
+      "kb_ai_score": 8.5
+    },
+    {
+      "fifa_code": "MAR",
+      "name_cn": "摩洛哥",
+      "group": "C",
+      "fifa_rank": 7,
+      "market_value_eur": 450000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 7.8,
+        "breakdown": {
+          "rank_score": 3.79,
+          "value_score": 2.5,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.3
+        }
+      },
+      "adjustment_reason": "FIFA第7非洲最高，2022四强班底，实力被低估",
+      "kb_ai_score": 8.0
+    },
+    {
+      "fifa_code": "NED",
+      "name_cn": "荷兰",
+      "group": "F",
+      "fifa_rank": 8,
+      "market_value_eur": 837000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.8,
+        "breakdown": {
+          "rank_score": 3.75,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": 8.3,
+      "expert_note": "范戴克+阿克+德弗赖防线，加克波+德佩锋线，中场德容缺阵是隐患"
+    },
+    {
+      "fifa_code": "POR",
+      "name_cn": "葡萄牙",
+      "group": "K",
+      "fifa_rank": 5,
+      "market_value_eur": 1020000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.8,
+        "breakdown": {
+          "rank_score": 3.86,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": -0.1
+        }
+      },
+      "adjustment_reason": "C罗41岁角色未定，莱奥纪律问题(红牌)",
+      "kb_ai_score": 8.7
+    },
+    {
+      "fifa_code": "COL",
+      "name_cn": "哥伦比亚",
+      "group": "K",
+      "fifa_rank": 12,
+      "market_value_eur": 380000000,
+      "confederation": "CONMEBOL",
+      "scores": {
+        "overall": 7.8,
+        "breakdown": {
+          "rank_score": 3.61,
+          "value_score": 2.46,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.2
+        }
+      },
+      "adjustment_reason": "FIFA第12，南美预选赛表现稳定",
+      "kb_ai_score": 7.5
+    },
+    {
+      "fifa_code": "ENG",
+      "name_cn": "英格兰",
+      "group": "L",
+      "fifa_rank": 4,
+      "market_value_eur": 1310000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.7,
+        "breakdown": {
+          "rank_score": 3.89,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": -0.2
+        }
+      },
+      "adjustment_reason": "进攻转化率低(23射1球)，图赫尔磨合中",
+      "kb_ai_score": 9.0
+    },
+    {
+      "fifa_code": "CRO",
+      "name_cn": "克罗地亚",
+      "group": "L",
+      "fifa_rank": 11,
+      "market_value_eur": 360000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.6,
+        "breakdown": {
+          "rank_score": 3.64,
+          "value_score": 2.44,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "莫德里奇最后一舞，格瓦迪奥尔领衔新防线，中场老化"
+    },
+    {
+      "fifa_code": "BRA",
+      "name_cn": "巴西",
+      "group": "C",
+      "fifa_rank": 6,
+      "market_value_eur": 912000000,
+      "confederation": "CONMEBOL",
+      "scores": {
+        "overall": 7.5,
+        "breakdown": {
+          "rank_score": 3.82,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": -0.3
+        }
+      },
+      "adjustment_reason": "内马尔恢复中，韦斯利重伤，防线失误多",
+      "kb_ai_score": 8.8
+    },
+    {
+      "fifa_code": "BEL",
+      "name_cn": "比利时",
+      "group": "G",
+      "fifa_rank": 9,
+      "market_value_eur": 543000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.5,
+        "breakdown": {
+          "rank_score": 3.71,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": -0.2
+        }
+      },
+      "adjustment_reason": "卢卡库恢复中，防守实验不稳定",
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "URU",
+      "name_cn": "乌拉圭",
+      "group": "H",
+      "fifa_rank": 16,
+      "market_value_eur": 450000000,
+      "confederation": "CONMEBOL",
+      "scores": {
+        "overall": 7.5,
+        "breakdown": {
+          "rank_score": 3.46,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "巴尔韦德+努涅斯+阿劳霍，新老交替完成，南美预选第2"
+    },
+    {
+      "fifa_code": "AUT",
+      "name_cn": "奥地利",
+      "group": "J",
+      "fifa_rank": 21,
+      "market_value_eur": 420000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.5,
+        "breakdown": {
+          "rank_score": 3.29,
+          "value_score": 2.49,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.2
+        }
+      },
+      "adjustment_reason": "FIFA第21，身价€4.2亿，朗尼克执教",
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "TUR",
+      "name_cn": "土耳其",
+      "group": "D",
+      "fifa_rank": 20,
+      "market_value_eur": 380000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.4,
+        "breakdown": {
+          "rank_score": 3.32,
+          "value_score": 2.46,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.1
+        }
+      },
+      "adjustment_reason": "身价可观€3.8亿，预选赛表现好",
+      "kb_ai_score": 7.5
+    },
+    {
+      "fifa_code": "SEN",
+      "name_cn": "塞内加尔",
+      "group": "I",
+      "fifa_rank": 13,
+      "market_value_eur": 400000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 7.4,
+        "breakdown": {
+          "rank_score": 3.57,
+          "value_score": 2.48,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.1
+        }
+      },
+      "adjustment_reason": "非洲冠军，FIFA第13，多名五大联赛球员",
+      "kb_ai_score": 7.3
+    },
+    {
+      "fifa_code": "SUI",
+      "name_cn": "瑞士",
+      "group": "B",
+      "fifa_rank": 18,
+      "market_value_eur": 350000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.3,
+        "breakdown": {
+          "rank_score": 3.39,
+          "value_score": 2.43,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "扎卡+阿坎吉+恩博洛，体系成熟但上限有限"
+    },
+    {
+      "fifa_code": "NOR",
+      "name_cn": "挪威",
+      "group": "I",
+      "fifa_rank": 31,
+      "market_value_eur": 601000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 7.2,
+        "breakdown": {
+          "rank_score": 2.93,
+          "value_score": 2.5,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.3
+        }
+      },
+      "adjustment_reason": "哈兰德+厄德高双核，身价€6亿第9",
+      "kb_ai_score": 7.8
+    },
+    {
+      "fifa_code": "ECU",
+      "name_cn": "厄瓜多尔",
+      "group": "E",
+      "fifa_rank": 22,
+      "market_value_eur": 280000000,
+      "confederation": "CONMEBOL",
+      "scores": {
+        "overall": 7.1,
+        "breakdown": {
+          "rank_score": 3.25,
+          "value_score": 2.36,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "凯塞多领衔，高原主场预选表现好，平地球场待验证"
+    },
+    {
+      "fifa_code": "JPN",
+      "name_cn": "日本",
+      "group": "F",
+      "fifa_rank": 17,
+      "market_value_eur": 320000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 7.0,
+        "breakdown": {
+          "rank_score": 3.43,
+          "value_score": 2.4,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.2
+        }
+      },
+      "adjustment_reason": "FIFA第17，战术体系成熟，多名五大联赛球员",
+      "kb_ai_score": 7.5
+    },
+    {
+      "fifa_code": "MEX",
+      "name_cn": "墨西哥",
+      "group": "A",
+      "fifa_rank": 14,
+      "market_value_eur": 168000000,
+      "confederation": "CONCACAF",
+      "scores": {
+        "overall": 6.7,
+        "breakdown": {
+          "rank_score": 3.54,
+          "value_score": 2.19,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "主办国，高原主场优势，但阵容老化严重"
+    },
+    {
+      "fifa_code": "USA",
+      "name_cn": "美国",
+      "group": "D",
+      "fifa_rank": 15,
+      "market_value_eur": 378000000,
+      "confederation": "CONCACAF",
+      "scores": {
+        "overall": 6.7,
+        "breakdown": {
+          "rank_score": 3.5,
+          "value_score": 2.46,
+          "confed_score": 1.0,
+          "manual_adjustment": -0.3
+        }
+      },
+      "adjustment_reason": "对欧洲队5连败，首战仅剩6天准备",
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "ALG",
+      "name_cn": "阿尔及利亚",
+      "group": "J",
+      "fifa_rank": 25,
+      "market_value_eur": 250000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 6.7,
+        "breakdown": {
+          "rank_score": 3.14,
+          "value_score": 2.32,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "马赫雷斯+本纳赛尔+阿明古伊里，攻击线有天赋"
+    },
+    {
+      "fifa_code": "KOR",
+      "name_cn": "韩国",
+      "group": "A",
+      "fifa_rank": 23,
+      "market_value_eur": 320000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 6.6,
+        "breakdown": {
+          "rank_score": 3.21,
+          "value_score": 2.4,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "孙兴慜+金玟哉+李刚仁，三条线都有五大联赛核心"
+    },
+    {
+      "fifa_code": "CZE",
+      "name_cn": "捷克",
+      "group": "A",
+      "fifa_rank": 39,
+      "market_value_eur": 380000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 6.6,
+        "breakdown": {
+          "rank_score": 2.64,
+          "value_score": 2.46,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "绍切克+希克领衔，身价€3.8亿被低估"
+    },
+    {
+      "fifa_code": "SWE",
+      "name_cn": "瑞典",
+      "group": "F",
+      "fifa_rank": 38,
+      "market_value_eur": 300000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 6.6,
+        "breakdown": {
+          "rank_score": 2.68,
+          "value_score": 2.38,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "伊萨克+库卢塞夫斯基+哲凯赖什，锋线三叉戟实力强"
+    },
+    {
+      "fifa_code": "IRN",
+      "name_cn": "伊朗",
+      "group": "G",
+      "fifa_rank": 19,
+      "market_value_eur": 180000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 6.6,
+        "breakdown": {
+          "rank_score": 3.36,
+          "value_score": 2.22,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "塔雷米+阿兹蒙双前锋，亚洲预选统治级表现"
+    },
+    {
+      "fifa_code": "CIV",
+      "name_cn": "科特迪瓦",
+      "group": "E",
+      "fifa_rank": 33,
+      "market_value_eur": 350000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 6.5,
+        "breakdown": {
+          "rank_score": 2.86,
+          "value_score": 2.43,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "AUS",
+      "name_cn": "澳大利亚",
+      "group": "D",
+      "fifa_rank": 24,
+      "market_value_eur": 200000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 6.4,
+        "breakdown": {
+          "rank_score": 3.18,
+          "value_score": 2.25,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "多名英冠/苏超球员，身体对抗强但技术粗糙"
+    },
+    {
+      "fifa_code": "SCO",
+      "name_cn": "苏格兰",
+      "group": "C",
+      "fifa_rank": 44,
+      "market_value_eur": 280000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 6.2,
+        "breakdown": {
+          "rank_score": 2.46,
+          "value_score": 2.36,
+          "confed_score": 1.5,
+          "manual_adjustment": -0.1
+        }
+      },
+      "adjustment_reason": "轮换阵容大胜但主力未全力，实力上限有限",
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "PAR",
+      "name_cn": "巴拉圭",
+      "group": "D",
+      "fifa_rank": 40,
+      "market_value_eur": 210000000,
+      "confederation": "CONMEBOL",
+      "scores": {
+        "overall": 6.2,
+        "breakdown": {
+          "rank_score": 2.61,
+          "value_score": 2.27,
+          "confed_score": 1.5,
+          "manual_adjustment": -0.2
+        }
+      },
+      "adjustment_reason": "恩西索伤退担架下场，核心可能缺阵",
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "CAN",
+      "name_cn": "加拿大",
+      "group": "B",
+      "fifa_rank": 26,
+      "market_value_eur": 176000000,
+      "confederation": "CONCACAF",
+      "scores": {
+        "overall": 6.1,
+        "breakdown": {
+          "rank_score": 3.11,
+          "value_score": 2.21,
+          "confed_score": 1.0,
+          "manual_adjustment": -0.2
+        }
+      },
+      "adjustment_reason": "拉林状态差，锋线深度不足",
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "BIH",
+      "name_cn": "波黑",
+      "group": "B",
+      "fifa_rank": 48,
+      "market_value_eur": 210000000,
+      "confederation": "UEFA",
+      "scores": {
+        "overall": 6.1,
+        "breakdown": {
+          "rank_score": 2.32,
+          "value_score": 2.27,
+          "confed_score": 1.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "EGY",
+      "name_cn": "埃及",
+      "group": "G",
+      "fifa_rank": 43,
+      "market_value_eur": 200000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 6.0,
+        "breakdown": {
+          "rank_score": 2.5,
+          "value_score": 2.25,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "萨拉赫领衔，非洲杯亚军，整体性提升"
+    },
+    {
+      "fifa_code": "TUN",
+      "name_cn": "突尼斯",
+      "group": "F",
+      "fifa_rank": 41,
+      "market_value_eur": 120000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 5.9,
+        "breakdown": {
+          "rank_score": 2.57,
+          "value_score": 2.08,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "RSA",
+      "name_cn": "南非",
+      "group": "A",
+      "fifa_rank": 45,
+      "market_value_eur": 150000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 5.8,
+        "breakdown": {
+          "rank_score": 2.43,
+          "value_score": 2.16,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "GHA",
+      "name_cn": "加纳",
+      "group": "L",
+      "fifa_rank": 50,
+      "market_value_eur": 200000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 5.8,
+        "breakdown": {
+          "rank_score": 2.25,
+          "value_score": 2.25,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null,
+      "expert_note": "托马斯+库杜斯+乔丹·阿尤，中场硬度好"
+    },
+    {
+      "fifa_code": "PAN",
+      "name_cn": "巴拿马",
+      "group": "L",
+      "fifa_rank": 34,
+      "market_value_eur": 80000000,
+      "confederation": "CONCACAF",
+      "scores": {
+        "overall": 5.8,
+        "breakdown": {
+          "rank_score": 2.82,
+          "value_score": 1.95,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "KSA",
+      "name_cn": "沙特阿拉伯",
+      "group": "H",
+      "fifa_rank": 42,
+      "market_value_eur": 90000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 5.5,
+        "breakdown": {
+          "rank_score": 2.54,
+          "value_score": 1.99,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "QAT",
+      "name_cn": "卡塔尔",
+      "group": "B",
+      "fifa_rank": 46,
+      "market_value_eur": 80000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 5.3,
+        "breakdown": {
+          "rank_score": 2.39,
+          "value_score": 1.95,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "COD",
+      "name_cn": "刚果民主共和国",
+      "group": "K",
+      "fifa_rank": 60,
+      "market_value_eur": 120000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 5.2,
+        "breakdown": {
+          "rank_score": 1.89,
+          "value_score": 2.08,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "HAI",
+      "name_cn": "海地",
+      "group": "C",
+      "fifa_rank": 47,
+      "market_value_eur": 40000000,
+      "confederation": "CONCACAF",
+      "scores": {
+        "overall": 5.1,
+        "breakdown": {
+          "rank_score": 2.36,
+          "value_score": 1.73,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "UZB",
+      "name_cn": "乌兹别克斯坦",
+      "group": "K",
+      "fifa_rank": 50,
+      "market_value_eur": 50000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 5.0,
+        "breakdown": {
+          "rank_score": 2.25,
+          "value_score": 1.8,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "JOR",
+      "name_cn": "约旦",
+      "group": "J",
+      "fifa_rank": 49,
+      "market_value_eur": 30000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 4.9,
+        "breakdown": {
+          "rank_score": 2.29,
+          "value_score": 1.63,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "IRQ",
+      "name_cn": "伊拉克",
+      "group": "I",
+      "fifa_rank": 70,
+      "market_value_eur": 50000000,
+      "confederation": "AFC",
+      "scores": {
+        "overall": 4.3,
+        "breakdown": {
+          "rank_score": 1.54,
+          "value_score": 1.8,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "CPV",
+      "name_cn": "佛得角",
+      "group": "H",
+      "fifa_rank": 83,
+      "market_value_eur": 30000000,
+      "confederation": "CAF",
+      "scores": {
+        "overall": 4.0,
+        "breakdown": {
+          "rank_score": 1.07,
+          "value_score": 1.63,
+          "confed_score": 1.25,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "CUW",
+      "name_cn": "库拉索",
+      "group": "E",
+      "fifa_rank": 83,
+      "market_value_eur": 20000000,
+      "confederation": "CONCACAF",
+      "scores": {
+        "overall": 3.6,
+        "breakdown": {
+          "rank_score": 1.07,
+          "value_score": 1.5,
+          "confed_score": 1.0,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    },
+    {
+      "fifa_code": "NZL",
+      "name_cn": "新西兰",
+      "group": "G",
+      "fifa_rank": 85,
+      "market_value_eur": 50000000,
+      "confederation": "OFC",
+      "scores": {
+        "overall": 3.3,
+        "breakdown": {
+          "rank_score": 1.0,
+          "value_score": 1.8,
+          "confed_score": 0.5,
+          "manual_adjustment": 0.0
+        }
+      },
+      "adjustment_reason": null,
+      "kb_ai_score": null
+    }
+  ]
+}
